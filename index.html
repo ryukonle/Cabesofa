@@ -6,7 +6,10 @@
 <meta name="color-scheme" content="light">
 <link rel="icon" href="data:,">
 <title>CabeSofá — El sofá que cabe en tu salón</title>
-<meta name="description" content="Comparador español de sofás por medida: chaise longue, modular y sofá cama comparados por encaje en salón, puerta y ascensor, plazas reales, cama real cuando aplique, coste total y riesgo de compra.">
+<meta name="description" content="Comparador español de sofás por medida: chaise longue, modular y sofá cama por encaje en salón, puerta y ascensor. Guía publicada: ¿cabe un sofá por tu puerta? Mide puerta, pasillo, ascensor, fondo abierto y cama real antes de comprar.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"¿Cabe un sofá por tu puerta? Mide antes de comprar","description":"Guía sin productos para medir puerta libre, pasillo y giros, ascensor, hueco final con fondo abierto y cama real antes de comprar un sofá.","inLanguage":"es-ES","datePublished":"2026-12-22","author":{"@type":"Organization","name":"CabeSofá"},"publisher":{"@type":"Organization","name":"CabeSofá"}}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
@@ -332,6 +335,133 @@ section.block{padding:88px 0;scroll-margin-top:96px}
 .material .mtxt h3{font-family:"Newsreader",Georgia,serif;font-weight:300;line-height:1.05;font-size:clamp(34px,4.6vw,54px);letter-spacing:-.015em}
 .material .mtxt h3 em{font-style:italic;color:var(--mustard-d)}
 .material .mtxt p{line-height:1.65;font-size:15.5px;color:var(--muted);max-width:48ch}
+
+/* guía publicada: puerta / pasillo / ascensor */
+.guides a.guide-row{text-decoration:none}
+.guides .guide-live{border-radius:6px;transition:background .2s}
+.guides .guide-live:hover{background:var(--sand2)}
+.guides .guide-live:focus-visible{outline:3px solid var(--rust);outline-offset:2px}
+.guides .live{
+  font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--ink);background:var(--mustard);
+  border:1.5px solid var(--mustard-d);border-radius:999px;padding:7px 12px;white-space:nowrap;
+}
+.guides .guide-live .t em{font-style:italic;color:var(--green)}
+@media(max-width:640px){.guides .live{grid-column:2;justify-self:start;margin-top:8px}}
+.guide-sec{background:var(--bone)}
+.guide-kicker{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:20px}
+.guide-kicker .live{
+  font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.1em;
+  text-transform:uppercase;background:var(--mustard);border:1.5px solid var(--mustard-d);
+  border-radius:999px;padding:7px 12px;transform:rotate(-1deg);
+}
+.guide-kicker .no{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--bronze);font-weight:600}
+.guide-title{
+  font-family:"Newsreader",Georgia,serif;font-weight:300;letter-spacing:-.015em;line-height:1.02;
+  font-size:clamp(42px,6.4vw,76px);max-width:15ch;
+}
+.guide-title em{font-style:italic;color:var(--green)}
+.guide-title em.must{color:var(--mustard-d)}
+.guide-lede{margin-top:22px;font-size:18px;line-height:1.65;color:var(--muted);max-width:62ch}
+.guide-lede strong{color:var(--ink)}
+.answer{
+  margin-top:40px;background:var(--green);color:var(--bone);border-radius:8px;
+  padding:32px;box-shadow:10px 12px 0 rgba(51,84,74,.2);transform:rotate(-.35deg);
+}
+.answer .eyebrow{color:var(--mustard);margin-bottom:12px}
+.answer p{font-family:"Newsreader",Georgia,serif;font-size:clamp(24px,3.4vw,34px);line-height:1.28;max-width:34ch}
+.answer p b{font-weight:500;color:var(--mustard)}
+.answer .ans-sub{font-family:"Archivo",sans-serif;font-size:15.5px;line-height:1.65;color:#d8e2d6;margin-top:14px;max-width:64ch}
+@media(max-width:640px){.answer{padding:24px}}
+.diagram-sheet{
+  margin-top:52px;border:1.5px solid var(--green);border-radius:8px;background:#f8f2df;
+  box-shadow:12px 14px 0 rgba(51,84,74,.16);padding:26px;
+}
+.diagram-sheet .cap{
+  display:flex;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;
+  font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--green-d);margin-bottom:18px;
+}
+.diagrams{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+@media(min-width:860px){.diagrams{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}
+.diagrams figure{margin:0;border-top:1px dashed var(--line-d);padding-top:16px}
+.diagrams svg{width:100%;height:auto;display:block}
+.diagrams figcaption{margin-top:12px;font-size:14.5px;line-height:1.55;color:var(--muted)}
+.diagrams figcaption b{display:block;font-family:"Newsreader",Georgia,serif;font-weight:500;font-size:21px;color:var(--ink);margin-bottom:3px}
+.diagrams .dim{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.05em}
+.guide-h{
+  font-family:"Newsreader",Georgia,serif;font-weight:300;letter-spacing:-.015em;line-height:1.05;
+  font-size:clamp(34px,4.8vw,54px);margin:72px 0 8px;max-width:20ch;
+}
+.guide-h em{font-style:italic;color:var(--mustard-d)}
+.guide-intro{color:var(--muted);line-height:1.65;max-width:64ch;margin-bottom:12px}
+.measures{list-style:none;margin:0;padding:0}
+.measures>li{
+  display:grid;grid-template-columns:64px minmax(0,1fr);gap:6px 22px;
+  padding:32px 0;border-top:1px solid var(--line-d);align-items:start;
+}
+.measures .mn{
+  font-family:"Newsreader",Georgia,serif;font-style:italic;font-weight:300;
+  font-size:52px;line-height:.9;color:var(--mustard-d);
+}
+.measures h3{font-family:"Newsreader",Georgia,serif;font-weight:500;font-size:clamp(26px,3.4vw,34px);line-height:1.12}
+.measures .note{
+  display:inline-block;margin:10px 0 2px;font-family:"IBM Plex Mono",monospace;font-size:11.5px;
+  letter-spacing:.06em;color:var(--rust);border:1.5px dashed var(--rust);border-radius:3px;padding:4px 9px;
+}
+.measures p{color:var(--muted);line-height:1.68;font-size:15.5px;max-width:68ch;margin-top:10px}
+.measures p strong{color:var(--ink)}
+.measures ul{margin:12px 0 0;padding-left:18px;display:grid;gap:7px;color:var(--muted);font-size:15px;line-height:1.6;max-width:68ch}
+.measures ul b{color:var(--ink)}
+@media(max-width:640px){.measures>li{grid-template-columns:44px minmax(0,1fr);gap:6px 14px}.measures .mn{font-size:38px}}
+.check-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:28px}
+@media(min-width:920px){.check-grid{grid-template-columns:1.05fr .95fr;gap:36px;align-items:start}}
+.checklist{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.checklist li{
+  display:flex;gap:14px;padding:16px 4px;border-top:1px solid var(--line);
+  font-size:15.5px;line-height:1.6;color:#3d362b;align-items:flex-start;
+}
+.checklist li::before{
+  content:"";flex:none;width:20px;height:20px;margin-top:2px;border:1.5px solid var(--green);
+  border-radius:4px;background:linear-gradient(135deg,transparent 44%,var(--mustard) 44%,var(--mustard) 58%,transparent 58%);
+}
+.checklist b{color:var(--ink)}
+.errors{background:var(--sand2);border:1px solid var(--line);border-radius:8px;padding:30px}
+.errors h3{font-family:"Newsreader",Georgia,serif;font-weight:500;font-size:28px;line-height:1.12;margin-bottom:16px}
+.errors ul{margin:0;padding:0;list-style:none;display:grid;gap:14px}
+.errors li{display:flex;gap:12px;font-size:15px;line-height:1.6;color:var(--muted)}
+.errors li::before{content:"✕";font-weight:800;color:var(--rust);flex:none}
+.errors li b{color:var(--ink)}
+@media(max-width:640px){.errors{padding:24px}}
+.compare-fields{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.compare-fields span{
+  font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.05em;
+  border:1.5px dashed var(--green-soft);border-radius:3px;padding:6px 10px;color:var(--green-d);
+  background:var(--bone2);
+}
+.faq{margin-top:28px;border-top:1px solid var(--line-d)}
+.faq details{border-bottom:1px solid var(--line-d)}
+.faq summary{
+  cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:18px;
+  padding:22px 4px;font-family:"Newsreader",Georgia,serif;font-weight:500;
+  font-size:clamp(21px,3vw,27px);line-height:1.2;min-height:44px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:"Archivo",sans-serif;font-weight:800;color:var(--rust);flex:none}
+.faq details[open] summary::after{content:"−"}
+.faq summary:focus-visible{outline:3px solid var(--rust);outline-offset:2px}
+.faq .faq-a{padding:0 4px 24px;color:var(--muted);line-height:1.68;font-size:15.5px;max-width:68ch}
+.faq .faq-a strong{color:var(--ink)}
+.guide-cta{
+  margin-top:56px;background:var(--mustard);color:var(--ink);border-radius:8px;padding:34px;
+  display:flex;gap:22px;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  box-shadow:10px 12px 0 rgba(156,109,22,.25);transform:rotate(-.35deg);
+}
+.guide-cta h3{font-family:"Newsreader",Georgia,serif;font-weight:400;font-style:italic;font-size:clamp(32px,4.4vw,48px);line-height:1.05;margin-bottom:8px}
+.guide-cta p{max-width:46em;color:#4a3a12;line-height:1.6}
+.guide-cta .btn{background:var(--green-d);border-color:var(--green-d);color:var(--bone2);flex:none}
+.guide-cta .btn:hover{background:var(--green)}
+@media(max-width:640px){.guide-cta{padding:26px}.guide-cta .btn{width:100%;justify-content:center}}
 
 /* comprobador */
 .checker{display:grid;grid-template-columns:minmax(0,1fr);gap:38px}
@@ -753,35 +883,40 @@ footer nav a:hover{color:var(--mustard)}
   <section class="block white-sec" id="guias">
     <div class="wrap">
       <div class="sec-head rv"><span class="no">03 / Guías</span><h2>Empieza por tu hueco, <em>no por el catálogo.</em></h2></div>
-      <p class="sec-sub">Guías en preparación, sin enlaces hasta que estén publicadas. Búsquedas concretas, no «los mejores sofás»: cada una partirá de una medida o un uso real: si un modelo no encaja en tu hueco, no aparece como recomendación aunque pague más comisión.</p>
+      <p class="sec-sub">Primera guía publicada, sin productos: medir puerta, pasillo y ascensor antes de comprar. El resto sigue en preparación, sin enlaces hasta que exista. Búsquedas concretas, no «los mejores sofás»: cada una partirá de una medida o un uso real; si un modelo no encaja en tu hueco, no aparece como recomendación aunque pague más comisión.</p>
       <ol class="guides">
+        <li><a class="guide-row guide-live" href="#guia-puerta-ascensor">
+          <span class="n">01</span><span class="t">¿Cabe un sofá por tu puerta? <em>Mide antes de comprar</em></span><span class="m">puerta · pasillo · ascensor</span><span class="live">Publicada · Leer →</span>
+          <span class="d">Las 5 medidas que deciden la entrega: puerta libre real, giros, cabina de ascensor, fondo abierto y cama real. Con checklist antes de pagar y errores típicos.
+          <span class="err">Error típico: mirar el ancho total y olvidar el bulto mayor.</span></span>
+        </a></li>
         <li><div class="guide-row">
-          <span class="n">01</span><span class="t">Sofá cama 140 × 190</span><span class="m">cama 140×190</span><span class="prep">En preparación</span>
+          <span class="n">02</span><span class="t">Sofá cama 140 × 190</span><span class="m">cama 140×190</span><span class="prep">En preparación</span>
           <span class="d">La cama de matrimonio estándar para invitados. Comparamos qué ancho total de sofá exige cada modelo para dar esos 140 cm reales, con colchón y grosor a la vista.
           <span class="err">Error típico: «2 plazas» que en realidad duerme a 120 cm.</span></span>
         </div></li>
         <li><div class="guide-row">
-          <span class="n">02</span><span class="t">Chaise longue reversible</span><span class="m">chaise reversible</span><span class="prep">En preparación</span>
+          <span class="n">03</span><span class="t">Chaise longue reversible</span><span class="m">chaise reversible</span><span class="prep">En preparación</span>
           <span class="d">Chaise a izquierda o derecha sin cambiar de sofá. Verificamos si es reversible de verdad o solo «configurable al pedir», y la medida exacta del chaise.
           <span class="err">Error típico: descubrir al mudarte que el lado no se puede cambiar.</span></span>
         </div></li>
         <li><div class="guide-row">
-          <span class="n">03</span><span class="t">Modular que entra por ascensor</span><span class="m">puerta y ascensor</span><span class="prep">En preparación</span>
+          <span class="n">04</span><span class="t">Modular que entra por ascensor</span><span class="m">puerta y ascensor</span><span class="prep">En preparación</span>
           <span class="d">Módulos, brazos desmontables y bultos que pasan por puerta estrecha y ascensor pequeño. Anotamos la medida del bulto mayor.
           <span class="err">Error típico: el sofá cabe en el salón, pero no sube por la escalera.</span></span>
         </div></li>
         <li><div class="guide-row">
-          <span class="n">04</span><span class="t">Sofá para salón pequeño</span><span class="m">ancho &lt; 200</span><span class="prep">En preparación</span>
+          <span class="n">05</span><span class="t">Sofá para salón pequeño</span><span class="m">ancho &lt; 200</span><span class="prep">En preparación</span>
           <span class="d">Menos de 200 cm de ancho y fondo corto, con o sin cama. Priorizamos plazas reales y paso libre para rodearlo.
           <span class="err">Error típico: mirar el ancho y olvidar el fondo y el paso.</span></span>
         </div></li>
         <li><div class="guide-row">
-          <span class="n">05</span><span class="t">Antimanchas y desenfundable</span><span class="m">lavable</span><span class="prep">En preparación</span>
+          <span class="n">06</span><span class="t">Antimanchas y desenfundable</span><span class="m">lavable</span><span class="prep">En preparación</span>
           <span class="d">Para casas con niños o mascotas: fundas que se quitan y se lavan, tejido tratado y qué cubre realmente la garantía de manchas.
           <span class="err">Error típico: «antimanchas» sin funda desmontable ni instrucciones de lavado.</span></span>
         </div></li>
         <li><div class="guide-row">
-          <span class="n">06</span><span class="t">Sofá cama para dormir a diario</span><span class="m">uso diario</span><span class="prep">En preparación</span>
+          <span class="n">07</span><span class="t">Sofá cama para dormir a diario</span><span class="m">uso diario</span><span class="prep">En preparación</span>
           <span class="d">Cuando el sofá cama es la cama principal: mecanismo de apertura diaria, colchón de verdad (14 cm o más) y recambio de fundas y piezas.
           <span class="err">Error típico: un mecanismo de invitados usado 365 noches al año.</span></span>
         </div></li>
@@ -808,10 +943,211 @@ footer nav a:hover{color:var(--mustard)}
     </div>
   </section>
 
+  <section class="block guide-sec" id="guia-puerta-ascensor" aria-labelledby="guia-titulo">
+    <div class="wrap">
+      <article>
+        <p class="guide-kicker"><span class="live">Guía publicada</span><span class="no">03 / Guías · Medir antes de comprar</span></p>
+        <h2 class="guide-title" id="guia-titulo">¿Cabe un sofá por tu puerta? <em>Mide</em> <em class="must">antes de comprar.</em></h2>
+        <p class="guide-lede">La mayoría de sofás no fracasan en el salón: fracasan en la puerta, en el giro del pasillo o dentro del ascensor. Esta guía no recomienda ningún modelo. Te da <strong>las cinco medidas que hay que tener antes de pagar</strong> y qué pedirle a la tienda para no descubrir el problema con el sofá ya en el rellano.</p>
+
+        <div class="answer">
+          <p class="eyebrow">Respuesta corta</p>
+          <p>Un sofá no cabe por su ancho total. Cabe —o no— por su <b>módulo más grande</b>, su fondo, su alto y los <b>giros</b> del camino.</p>
+          <p class="ans-sub">Un modular de 260 cm puede entrar pieza a pieza por una puerta estrecha, y un sofá de una pieza de 190 cm puede quedarse fuera si es alto, profundo y tiene que girar en un pasillo corto. Por eso la pregunta útil no es «¿cuánto mide el sofá?», sino «¿cuánto mide el bulto mayor, ya embalado, y por dónde tiene que pasar?».</p>
+        </div>
+
+        <div class="diagram-sheet">
+          <div class="cap"><span>El camino, en planta · esquema</span><span>Puerta · giro · ascensor</span></div>
+          <div class="diagrams">
+            <figure>
+              <svg viewBox="0 0 300 190" role="img" aria-label="Esquema de una puerta: la medida útil es el paso libre entre el marco y la hoja abierta, no el ancho nominal">
+                <defs><marker id="arr-g1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c2502a"/></marker></defs>
+                <line x1="20" y1="58" x2="118" y2="58" stroke="#33544a" stroke-width="9"/>
+                <line x1="218" y1="58" x2="280" y2="58" stroke="#33544a" stroke-width="9"/>
+                <line x1="218" y1="58" x2="158" y2="140" stroke="#d9a441" stroke-width="9" stroke-linecap="round"/>
+                <circle cx="218" cy="58" r="5" fill="#24423a"/>
+                <path d="M218 58 A82 82 0 0 0 158 140" fill="none" stroke="#c9b992" stroke-width="1.5" stroke-dasharray="4 5"/>
+                <g stroke="#c2502a" stroke-width="1.4">
+                  <line x1="118" y1="34" x2="118" y2="82"/><line x1="196" y1="34" x2="196" y2="82"/>
+                  <line x1="118" y1="44" x2="196" y2="44" marker-start="url(#arr-g1)" marker-end="url(#arr-g1)"/>
+                </g>
+                <text class="dim" x="157" y="26" text-anchor="middle" fill="#c2502a">PASO LIBRE REAL</text>
+                <text class="dim" x="150" y="172" text-anchor="middle" fill="#5d5546">MARCO A HOJA ABIERTA</text>
+              </svg>
+              <figcaption><b>1 · La puerta</b>El ancho «de 70» es el de la hoja. El paso útil, entre marco y hoja abierta, siempre es algo menos.</figcaption>
+            </figure>
+            <figure>
+              <svg viewBox="0 0 300 190" role="img" aria-label="Esquema de un giro en un pasillo en ele: el módulo gira en diagonal y necesita largo además de ancho">
+                <defs><marker id="arr-g2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c2502a"/></marker></defs>
+                <path d="M30 168 L30 96 L196 96 L196 26 L272 26 L272 168 L168 168 L168 122 L104 122 L104 168 Z" fill="#efe6d2" stroke="#33544a" stroke-width="2.5"/>
+                <g transform="rotate(-38 150 108)">
+                  <rect x="86" y="82" width="128" height="52" rx="8" fill="#d9a441" stroke="#8a5a10" stroke-width="2.5"/>
+                  <line x1="150" y1="82" x2="150" y2="134" stroke="#8a5a10" stroke-width="1.5" stroke-dasharray="4 4"/>
+                </g>
+                <path d="M66 150 Q66 108 108 108" fill="none" stroke="#c2502a" stroke-width="2" marker-end="url(#arr-g2)"/>
+                <text class="dim" x="150" y="186" text-anchor="middle" fill="#c2502a">EL LARGO DEL BULTO MANDA</text>
+              </svg>
+              <figcaption><b>2 · El giro</b>En una esquina el bulto va en diagonal: importa su largo y su fondo, no solo si «pasa» por el ancho del pasillo.</figcaption>
+            </figure>
+            <figure>
+              <svg viewBox="0 0 300 190" role="img" aria-label="Esquema de un ascensor: hay que medir la puerta libre y la cabina por dentro, ancho, fondo y alto">
+                <defs><marker id="arr-g3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c2502a"/></marker></defs>
+                <rect x="62" y="18" width="176" height="140" fill="none" stroke="#33544a" stroke-width="3"/>
+                <rect x="78" y="34" width="144" height="108" fill="#efe6d2" stroke="#c9b992" stroke-width="1.5" stroke-dasharray="5 4"/>
+                <rect x="96" y="52" width="108" height="72" rx="8" fill="#d9a441" stroke="#8a5a10" stroke-width="2.5"/>
+                <line x1="62" y1="158" x2="118" y2="158" stroke="#33544a" stroke-width="9"/>
+                <line x1="182" y1="158" x2="238" y2="158" stroke="#33544a" stroke-width="9"/>
+                <g stroke="#c2502a" stroke-width="1.4">
+                  <line x1="118" y1="166" x2="118" y2="182"/><line x1="182" y1="166" x2="182" y2="182"/>
+                  <line x1="118" y1="176" x2="182" y2="176" marker-start="url(#arr-g3)" marker-end="url(#arr-g3)"/>
+                </g>
+                <text class="dim" x="150" y="46" text-anchor="middle" fill="#24423a">CABINA POR DENTRO</text>
+                <text class="dim" x="150" y="140" text-anchor="middle" fill="#c2502a">PUERTA LIBRE</text>
+              </svg>
+              <figcaption><b>3 · El ascensor</b>Dos medidas distintas: la puerta por la que entra y la cabina en la que tiene que caber —y a veces girar—.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <h3 class="guide-h">Las 5 medidas, <em>en orden.</em></h3>
+        <p class="guide-intro">Cinta métrica, papel y diez minutos. Apunta cada medida en centímetros y quédate con la más estrecha de cada tramo: esa es la que manda.</p>
+        <ol class="measures">
+          <li>
+            <span class="mn">1</span>
+            <div>
+              <h3>Puerta libre real</h3>
+              <span class="note">Anota: paso libre × alto libre, de cada puerta del camino</span>
+              <p>Abre la puerta del todo y mide <strong>el hueco que queda de verdad</strong>: desde el marco o el galce hasta la hoja abierta, sin olvidar la manilla. Una puerta «de 70 cm» suele dejar un paso útil algo menor, y esa diferencia es justo la que atasca un bulto. Mide también el <strong>alto libre</strong> —del suelo al marco— y cualquier escalón o umbral.</p>
+              <ul>
+                <li><b>Todas las puertas del camino:</b> portal, entrada de casa y la del salón. La más estrecha decide.</li>
+                <li><b>Si la hoja se puede descolgar,</b> ganas unos centímetros; anótalo como plan B, no como medida base.</li>
+                <li><b>Compara contra el fondo o el alto del bulto,</b> según cómo vaya a entrar: de frente, de canto o tumbado.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <span class="mn">2</span>
+            <div>
+              <h3>Pasillo, esquinas y giros</h3>
+              <span class="note">Anota: ancho del pasillo y largo disponible en cada giro</span>
+              <p>Un pasillo recto perdona casi todo; <strong>el giro es donde se quedan los sofás</strong>. Al girar, el bulto se pone en diagonal y necesita largo además de ancho: cuanto más largo y profundo sea el módulo, más pasillo consume la maniobra. Mide el ancho del pasillo, el largo libre antes y después de cada esquina y la altura libre si hay vigas, lámparas o un falso techo.</p>
+              <ul>
+                <li><b>Obstáculos que restan:</b> radiadores, zócalos gruesos, muebles de entrada, barandilla y el arranque de la escalera.</li>
+                <li><b>En escalera:</b> ancho útil, rellanos y si el bulto puede bascular sobre la barandilla sin tocar el techo.</li>
+                <li><b>Prueba barata:</b> recorta en cartón el rectángulo del bulto mayor y haz el recorrido. Si el cartón roza, el sofá también.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <span class="mn">3</span>
+            <div>
+              <h3>Ascensor: cabina y puerta</h3>
+              <span class="note">Anota: puerta libre y cabina interior (ancho × fondo × alto)</span>
+              <p>Son dos filtros seguidos. Primero, <strong>la puerta del ascensor abierta del todo</strong>: su paso libre y su alto. Segundo, <strong>la cabina por dentro</strong>: ancho, fondo y alto útiles, descontando pasamanos y protecciones. Un bulto puede pasar por la puerta y no caber dentro, o caber dentro si entra en diagonal pero no poder girar para salir.</p>
+              <ul>
+                <li><b>La diagonal de la cabina no es una promesa:</b> solo sirve si el bulto puede entrar, girar y salir por esa misma puerta.</li>
+                <li><b>El alto manda en bultos largos:</b> a veces el módulo entra de pie; comprueba el alto de cabina y de puerta.</li>
+                <li><b>Si no cabe en el ascensor,</b> pregunta antes de pagar si la tienda sube por escalera, cuánto cuesta y hasta qué piso.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <span class="mn">4</span>
+            <div>
+              <h3>Hueco final y fondo abierto</h3>
+              <span class="note">Anota: ancho del hueco y largo libre desde la pared</span>
+              <p>Ya dentro, el sofá tiene que vivir. Mide el <strong>ancho del hueco</strong> entre paredes o muebles y deja unos centímetros de margen: encajarlo a presión bloquea enchufes, radiadores y la limpieza. Y mide el <strong>largo libre desde la pared</strong> hasta donde puede llegar el chaise o la cama abierta sin cerrar el paso.</p>
+              <ul>
+                <li><b>Fondo cerrado ≠ fondo abierto:</b> un sofá cama de 98 cm de fondo puede necesitar 200–230 cm al abrirse, según el mecanismo.</li>
+                <li><b>Deja paso por el pie</b> de la cama abierta o alrededor del chaise; si no, cada noche es una gincana.</li>
+                <li><b>Lado del chaise:</b> izquierda o derecha mirando el sofá de frente, y si es reversible de verdad o solo al pedirlo.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <span class="mn">5</span>
+            <div>
+              <h3>Cama real, si es sofá cama</h3>
+              <span class="note">Anota: colchón útil en cm y grosor, no «plazas»</span>
+              <p>«2 plazas» no es una medida. Lo que duerme es <strong>el colchón útil: ancho × largo y grosor</strong>. Una cama de 140 × 190 cm es una doble estrecha —la de matrimonio estándar de invitados—; por debajo de 130 cm de ancho, dos adultos duermen justos. Comprueba también qué ancho total de sofá exige esa cama: los brazos y el mecanismo se comen centímetros.</p>
+              <ul>
+                <li><b>Exige la cama en centímetros</b> en la ficha; si solo dice «plazas», pide la medida o descarta el dato.</li>
+                <li><b>Grosor del colchón:</b> no es lo mismo una colchoneta fina que un colchón de 14 cm o más para uso frecuente.</li>
+                <li><b>Cruza cama y fondo abierto:</b> cama grande con fondo abierto corto no existe; si los números no cuadran, pregunta.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+
+        <h3 class="guide-h">Antes de pagar: <em>checklist.</em></h3>
+        <p class="guide-intro">Con tus cinco medidas apuntadas, esto es lo que hay que confirmar con la tienda —por escrito si puede ser— antes de que el sofá salga del almacén.</p>
+        <div class="check-grid">
+          <ul class="checklist">
+            <li><span><b>Medida del bulto mayor ya embalado</b> (ancho × fondo × alto). El embalaje suma centímetros que la ficha del sofá montado no muestra.</span></li>
+            <li><span><b>En cuántas piezas llega</b> y qué se desmonta de verdad: brazos, respaldo, patas o chaise. «Desmontable» sin detalle no vale.</span></li>
+            <li><span><b>Tu paso más estrecho contra ese bulto:</b> puerta libre, giro y ascensor, con margen. Si va justo, que lo confirme la tienda.</span></li>
+            <li><span><b>Entrega hasta dónde:</b> portal, puerta de casa o salón; subida por escalera y montaje incluidos o aparte, y su coste.</span></li>
+            <li><span><b>Si no entra, qué pasa:</b> quién se lo lleva, cuánto cuesta la devolución y si un sofá personalizado o a medida queda excluido.</span></li>
+            <li><span><b>Hueco y fondo abierto comprobados</b> en el salón, con el lado del chaise y el paso por el pie de la cama.</span></li>
+            <li><span><b>Cama real en centímetros</b> y grosor del colchón, si es sofá cama. Sin ese dato, no hay comparación posible.</span></li>
+          </ul>
+          <aside class="errors">
+            <h3>Errores típicos</h3>
+            <ul>
+              <li><span><b>Fiarse del ancho total.</b> El que entra por la puerta es el bulto mayor, no el sofá montado.</span></li>
+              <li><span><b>Usar la medida nominal de la puerta.</b> «Es de 70» no es el paso libre real.</span></li>
+              <li><span><b>Olvidar el embalaje</b> y los brazos que no se quitan.</span></li>
+              <li><span><b>Calcular la diagonal del ascensor</b> y dar por hecho que el bulto podrá girar dentro.</span></li>
+              <li><span><b>Medir el salón cerrado</b> y descubrir la cama abierta contra la mesa o la pared.</span></li>
+              <li><span><b>Suponer la devolución fácil.</b> En un sofá, devolver puede costar dinero y días; se lee antes, no después.</span></li>
+            </ul>
+          </aside>
+        </div>
+
+        <h3 class="guide-h">Cómo lo comparará <em>CabeSofá.</em></h3>
+        <p class="guide-intro">Cuando el catálogo esté publicado, cada ficha llevará estos campos junto al precio, para que puedas filtrar por tu puerta y tu ascensor antes de enamorarte de una foto. Si una tienda no publica un dato, la ficha lo dirá en vez de rellenarlo a ojo: un modelo sin bulto mayor conocido no podrá presentarse como «entra por ascensor pequeño».</p>
+        <div class="compare-fields" aria-label="Campos de entrada en casa que comparará CabeSofá">
+          <span>bulto mayor embalado</span><span>piezas y desmontaje</span><span>brazos desmontables</span>
+          <span>fondo abierto</span><span>cama real y colchón</span><span>lado del chaise</span>
+          <span>subida y montaje</span><span>devolución: días y coste</span><span>fecha de comprobación</span>
+        </div>
+        <p class="guide-intro" style="margin-top:20px">El orden será por encaje primero —lo que cabe en tu salón y entra por tu puerta— y después por coste total entregado. La comisión de afiliación, cuando la haya, no moverá ese orden; está explicado en <a href="#transparencia">cómo ganamos dinero</a> y en el <a href="#metodologia">método</a>.</p>
+
+        <h3 class="guide-h">Preguntas <em>frecuentes.</em></h3>
+        <div class="faq">
+          <details>
+            <summary>¿Cabe un sofá por una puerta de 70 cm?</summary>
+            <p class="faq-a">Depende del bulto, no del sofá montado. Primero mide el <strong>paso libre real</strong> de esa puerta, que será algo menos de 70 cm. Después compara: el fondo o el alto del módulo más grande —embalado— tiene que ser menor que ese paso, con margen, y el largo del bulto tiene que poder girar en el pasillo. Un modular por piezas o con brazos desmontables tiene muchas más opciones que un sofá de una pieza alto y profundo. Si el bulto mayor no consta, pídelo a la tienda antes de pagar.</p>
+          </details>
+          <details>
+            <summary>¿Cuánto fondo necesita un sofá cama abierto?</summary>
+            <p class="faq-a">Varía según el mecanismo: lo habitual es moverse en torno a <strong>200–230 cm desde la pared</strong>, pero no es una cifra fija ni vale para todos los modelos. Hay aperturas que despliegan la cama hacia delante y otras que la sacan con menos recorrido. La única medida válida es el <strong>fondo abierto que declare la ficha del modelo</strong>; compáralo con tu largo libre y deja además paso por el pie de la cama.</p>
+          </details>
+          <details>
+            <summary>¿Una cama de 140 × 190 cm es de matrimonio?</summary>
+            <p class="faq-a">Es una <strong>doble estrecha</strong>: el tamaño clásico de invitados y el mínimo razonable para dos adultos. Duermen dos, pero con menos holgura que en una cama de 150 o 160 cm. Si el sofá cama va a ser cama principal o se usa a menudo, mira también el grosor del colchón y el mecanismo de apertura diaria; si es para invitados ocasionales, 140 × 190 con un colchón decente cumple de sobra.</p>
+          </details>
+          <details>
+            <summary>¿Y si el sofá no cabe en el ascensor?</summary>
+            <p class="faq-a">Quedan tres vías, en este orden: que el modelo llegue <strong>por piezas</strong> o se desmonte más; que la tienda lo suba <strong>por la escalera</strong> —confirma ancho, giros, piso máximo y coste antes de pagar—; o elegir otro modelo cuyo bulto mayor sí entre. Lo que no funciona es descubrirlo el día de la entrega: la devolución de un sofá que no ha entrado puede tener coste y condiciones que hay que leer antes.</p>
+          </details>
+        </div>
+
+        <div class="guide-cta">
+          <div>
+            <h3>Ya tienes las medidas. ¿Cabe?</h3>
+            <p>Introduce tu hueco, el fondo disponible y tu puerta o ascensor más estrecho en el comprobador de encaje y te decimos qué tamaño buscar y qué vigilar en la entrega.</p>
+          </div>
+          <a class="btn" href="#encaje">Ir al comprobador →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
   <section class="block" id="encaje">
     <div class="wrap">
       <div class="sec-head rv"><span class="no">04 / Comprobador</span><h2>Primero mide. <em class="must">Después enamórate.</em></h2></div>
-      <p class="sec-sub">Introduce tu hueco y te decimos qué tamaño de sofá buscar y qué vigilar en la entrega. Es una orientación: la medida que manda es siempre la de la ficha del modelo.</p>
+      <p class="sec-sub">Introduce tu hueco y te decimos qué tamaño de sofá buscar y qué vigilar en la entrega. Es una orientación: la medida que manda es siempre la de la ficha del modelo. ¿No sabes qué medir? Empieza por la <a href="#guia-puerta-ascensor">guía de puerta, pasillo y ascensor</a>.</p>
       <div class="checker">
         <div class="fields">
           <div class="field">
@@ -998,6 +1334,7 @@ footer nav a:hover{color:var(--mustard)}
   <div class="wrap">
     <span><strong>Cabe<i>Sofá</i></strong> · Comparador de sofás por medida: chaise, modular y sofá cama. Sin venta directa.</span>
     <nav aria-label="Enlaces legales">
+      <a href="#guia-puerta-ascensor">Guía: puerta y ascensor</a>
       <a href="#transparencia">Afiliación</a>
       <a href="#privacidad">Privacidad</a>
       <a href="#aviso-legal">Aviso legal</a>
