@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<link rel="icon" href="data:,">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='9' fill='%23f4eee1'/%3E%3Cg fill='none' stroke='%2324423a' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M15 5H7a2 2 0 0 0-2 2v8'/%3E%3Cpath d='M33 5h8a2 2 0 0 1 2 2v8'/%3E%3Cpath d='M15 43H7a2 2 0 0 1-2-2v-8'/%3E%3Cpath d='M33 43h8a2 2 0 0 0 2-2v-8'/%3E%3C/g%3E%3Cg stroke='%23c2502a' stroke-width='2' stroke-linecap='round'%3E%3Cline x1='14' y1='11' x2='34' y2='11'/%3E%3Cline x1='14' y1='8.5' x2='14' y2='13.5'/%3E%3Cline x1='34' y1='8.5' x2='34' y2='13.5'/%3E%3C/g%3E%3Cg fill='%23d9a441' stroke='%238a5a10' stroke-width='1.6'%3E%3Crect x='14' y='17' width='20' height='11' rx='3.5'/%3E%3Crect x='10.5' y='24' width='7' height='12' rx='3'/%3E%3Crect x='30.5' y='24' width='7' height='12' rx='3'/%3E%3Crect x='16' y='27' width='16' height='8' rx='2.5' fill='%23eabb5f'/%3E%3C/g%3E%3Cg stroke='%238a5a10' stroke-width='2.4' stroke-linecap='round'%3E%3Cline x1='15' y1='37' x2='15' y2='40'/%3E%3Cline x1='33' y1='37' x2='33' y2='40'/%3E%3C/g%3E%3C/svg%3E">
 <title>CabeSofá — El sofá que cabe en tu salón</title>
 <meta name="description" content="Comparador español de sofás por medida: chaise longue, modular y sofá cama por encaje en salón, puerta y ascensor. Guías publicadas sin productos: medir puerta y ascensor, chaise izquierda o derecha, cama real 120/140/160 y tejido antimanchas y desenfundable.">
 <script type="application/ld+json">
@@ -68,13 +68,16 @@ a{color:inherit}
 .logo{
   font-family:"Newsreader",Georgia,serif;font-weight:500;font-size:34px;line-height:1;
   letter-spacing:-.01em;text-decoration:none;color:var(--green-d);
-  display:inline-flex;align-items:baseline;min-height:44px;
+  display:inline-flex;align-items:center;gap:12px;min-height:44px;
 }
+.brand-mark{width:42px;height:42px;flex:none;color:var(--green-d)}
+footer .brand-mark{width:30px;height:30px;color:var(--bone);vertical-align:-8px;margin-right:8px}
+@media(max-width:640px){.brand-mark{width:36px;height:36px}}
 .logo i{font-style:italic;color:var(--mustard-d)}
 .logo .tag{
   font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:600;letter-spacing:.12em;
   text-transform:uppercase;border:1.5px dashed var(--green-soft);border-radius:3px;
-  padding:4px 8px;margin-left:14px;color:var(--green);align-self:center;
+  padding:4px 8px;margin-left:2px;color:var(--green);align-self:center;
 }
 @media(max-width:640px){.logo .tag{display:none}.logo{font-size:30px}}
 .nav{display:flex;gap:2px;flex-wrap:wrap}
@@ -518,6 +521,13 @@ section.block{padding:88px 0;scroll-margin-top:96px}
 .route-bar{height:8px;border-radius:99px;background:var(--sand);overflow:hidden;margin-bottom:18px}
 .route-bar i{display:block;height:100%;width:20%;background:var(--rust);border-radius:99px;transition:width .5s cubic-bezier(.2,.7,.2,1)}
 #chaise-play-rect,#chaise-play-ghost,#bed-play-rect,#bed-pillow-l,#bed-pillow-r{transition:transform .55s cubic-bezier(.3,.8,.25,1),opacity .35s}
+#bed-person-l,#bed-person-r{transition:transform .55s cubic-bezier(.3,.8,.25,1)}
+#bed-play-svg .pose{display:none}
+#bed-play-svg[data-w="120"] .pose-120{display:block}
+#bed-play-svg[data-w="140"] .pose-140{display:block}
+#bed-play-svg[data-w="160"] .pose-160{display:block}
+.bed-mood{text-align:center;margin-top:12px}
+.bed-mood span{display:inline-block;background:var(--mustard);border:1.5px solid var(--mustard-d);border-radius:999px;padding:7px 16px;font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:20px;line-height:1.15;color:var(--ink);transform:rotate(-1deg)}
 .matrix{margin-top:6px;border-top:1px solid var(--line-d)}
 .matrix .mrow{display:grid;grid-template-columns:minmax(0,1.55fr) repeat(4,minmax(0,.55fr));gap:6px;align-items:center;padding:13px 2px;border-bottom:1px solid var(--line)}
 .matrix .mrow.head{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-align:center}
@@ -547,7 +557,7 @@ section.block{padding:88px 0;scroll-margin-top:96px}
 .next-guide .ng-t em{font-style:italic;color:var(--mustard)}
 .next-guide .ng-arr{font-size:30px;font-weight:800;color:var(--mustard)}
 @media(max-width:640px){.play{padding:20px}.guide-index{top:66px;border-radius:18px}.guide-index a{font-size:12.5px;padding:9px 8px}.next-guide{padding:22px}.mid-cta .btn{width:100%;justify-content:center}}
-@media(prefers-reduced-motion:reduce){.route-bar i,#chaise-play-rect,#chaise-play-ghost,#bed-play-rect,#bed-pillow-l,#bed-pillow-r,.lights i,.next-guide,.play-controls button{transition:none}.next-guide:hover,.play-controls button:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){.route-bar i,#chaise-play-rect,#chaise-play-ghost,#bed-play-rect,#bed-pillow-l,#bed-pillow-r,#bed-person-l,#bed-person-r,.lights i,.next-guide,.play-controls button{transition:none}.next-guide:hover,.play-controls button:hover{transform:none}}
 
 /* comprobador */
 .checker{display:grid;grid-template-columns:minmax(0,1fr);gap:38px}
@@ -676,7 +686,7 @@ footer nav a:hover{color:var(--mustard)}
   </div>
   <div class="topbar">
     <div class="wrap topbar-in">
-      <a class="logo" href="#" aria-label="CabeSofá, inicio">Cabe<i>Sofá</i><span class="tag">Taller de medidas</span></a>
+      <a class="logo" href="#" aria-label="CabeSofá, inicio"><svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M15 5H7a2 2 0 0 0-2 2v8"/><path d="M33 5h8a2 2 0 0 1 2 2v8"/><path d="M15 43H7a2 2 0 0 1-2-2v-8"/><path d="M33 43h8a2 2 0 0 0 2-2v-8"/></g><g stroke="#c2502a" stroke-width="2" stroke-linecap="round"><line x1="14" y1="11" x2="34" y2="11"/><line x1="14" y1="8.5" x2="14" y2="13.5"/><line x1="34" y1="8.5" x2="34" y2="13.5"/></g><g fill="#d9a441" stroke="#8a5a10" stroke-width="1.6"><rect x="14" y="17" width="20" height="11" rx="3.5"/><rect x="10.5" y="24" width="7" height="12" rx="3"/><rect x="30.5" y="24" width="7" height="12" rx="3"/><rect x="16" y="27" width="16" height="8" rx="2.5" fill="#eabb5f"/></g><g stroke="#8a5a10" stroke-width="2.4" stroke-linecap="round"><line x1="15" y1="37" x2="15" y2="40"/><line x1="33" y1="37" x2="33" y2="40"/></g></svg><span>Cabe<i>Sofá</i></span><span class="tag">Taller de medidas</span></a>
       <nav class="nav" aria-label="Secciones de la web">
         <a href="#tipos">Tipos</a>
         <a href="#configurador">Configurador</a>
@@ -1595,24 +1605,74 @@ footer nav a:hover{color:var(--mustard)}
       <div class="play" id="cama-comparador">
      <div class="cap"><span>Comparador a escala · planta</span><span>Ancho útil del colchón</span></div>
      <h3>120, 140 o 160: <em>míralo, no lo imagines.</em></h3>
-     <p class="play-sub">La cama cambia a escala real entre opciones. Fíjate en lo que queda para cada persona: ahí se nota cada 20&nbsp;cm.</p>
+     <p class="play-sub">La cama cambia a escala real entre opciones. Fíjate en lo que queda para cada persona: ahí se nota cada 20&nbsp;cm. Las dos personas no cambian de tamaño; cambia el espacio que les sobra.</p>
      <div class="play-controls" role="group" aria-label="Ancho de cama en centímetros">
        <button type="button" data-bed="120" aria-pressed="false">120 cm</button>
        <button type="button" data-bed="140" aria-pressed="true">140 cm</button>
        <button type="button" data-bed="160" aria-pressed="false">160 cm</button>
      </div>
      <div class="play-grid">
-       <svg viewBox="0 0 320 215" role="img" aria-label="Planta interactiva de una cama de sofá cama cuyo ancho cambia a escala entre 120, 140 y 160 centímetros">
+       <div class="bed-stage">
+       <svg id="bed-play-svg" data-w="140" viewBox="0 0 320 244" role="img" aria-label="Planta interactiva de una cama de sofá cama con dos personas dibujadas acostadas: el ancho cambia a escala entre 120, 140 y 160 centímetros y las personas, siempre del mismo tamaño, pasan de ir codo a codo a dormir con holgura">
          <line x1="25" y1="24" x2="295" y2="24" stroke="#33544a" stroke-width="8"/><text class="dim" x="29" y="15" fill="#5d5546">PARED</text>
          <rect x="45" y="24" width="230" height="42" fill="#d9a441" stroke="#8a5a10" stroke-width="2.5"/>
          <text class="dim" x="160" y="50" text-anchor="middle" fill="#5d4a1e">SOFÁ CERRADO</text>
-         <rect id="bed-play-rect" x="72.5" y="66" width="175" height="104" fill="#faf6ec" stroke="#c2502a" stroke-width="2.5"/>
-         <rect id="bed-pillow-l" x="82" y="76" width="72" height="26" rx="5" fill="#efe6d2" stroke="#c9b992" stroke-width="1.5"/>
-         <rect id="bed-pillow-r" x="166" y="76" width="72" height="26" rx="5" fill="#efe6d2" stroke="#c9b992" stroke-width="1.5"/>
-         <text id="bed-play-label" x="160" y="140" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="24" fill="#24423a">140 × 190</text>
-         <line x1="25" y1="170" x2="295" y2="170" stroke="#c2502a" stroke-width="1.5" stroke-dasharray="5 4"/>
-         <text class="dim" x="160" y="192" text-anchor="middle" fill="#c2502a">FONDO ABIERTO 200–230 · PASO POR EL PIE</text>
+         <rect id="bed-play-rect" x="72.5" y="66" width="175" height="122" fill="#faf6ec" stroke="#c2502a" stroke-width="2.5"/>
+         <rect id="bed-pillow-l" x="82" y="74" width="72" height="28" rx="6" fill="#efe6d2" stroke="#c9b992" stroke-width="1.5"/>
+         <rect id="bed-pillow-r" x="166" y="74" width="72" height="28" rx="6" fill="#efe6d2" stroke="#c9b992" stroke-width="1.5"/>
+         <!-- persona izquierda: tamaño fijo, solo cambia su posición -->
+         <g id="bed-person-l" style="transform:translateX(124px)">
+           <rect x="-26" y="104" width="52" height="70" rx="21" fill="#33544a"/>
+           <path d="M-8 105 L0 115 L8 105" fill="none" stroke="#f4eee1" stroke-width="2.5" stroke-linecap="round"/>
+           <path d="M-26 136 H26 V153 Q26 174 5 174 H-5 Q-26 174 -26 153 Z" fill="#efe6d2" stroke="#c9b992" stroke-width="1.5"/>
+           <line x1="-26" y1="146" x2="26" y2="146" stroke="#d9a441" stroke-width="3"/>
+           <ellipse cx="-11" cy="176" rx="9" ry="5.5" fill="#faf6ec" stroke="#c9b992" stroke-width="1.5"/>
+           <ellipse cx="11" cy="176" rx="9" ry="5.5" fill="#faf6ec" stroke="#c9b992" stroke-width="1.5"/>
+           <g class="pose pose-120" fill="none" stroke="#2c4a40" stroke-width="10" stroke-linecap="round"><path d="M-23 112 L-27 144"/><path d="M23 112 L27 144"/></g>
+           <g class="pose pose-120" fill="#e8b48c"><circle cx="-27" cy="148" r="5"/><circle cx="27" cy="148" r="5"/></g>
+           <g class="pose pose-140" fill="none" stroke="#2c4a40" stroke-width="10" stroke-linecap="round"><path d="M-23 112 L-31 140"/><path d="M23 114 Q16 132 3 137"/></g>
+           <g class="pose pose-140" fill="#e8b48c"><circle cx="-31" cy="144" r="5"/><circle cx="0" cy="137" r="5"/></g>
+           <g class="pose pose-160" fill="none" stroke="#2c4a40" stroke-width="10" stroke-linecap="round"><path d="M-23 112 Q-40 106 -43 90"/><path d="M23 112 Q37 118 41 133"/></g>
+           <g class="pose pose-160" fill="#e8b48c"><circle cx="-43" cy="86" r="5"/><circle cx="42" cy="137" r="5"/></g>
+           <circle cx="0" cy="88" r="15" fill="#e8b48c"/>
+           <path d="M-15 88 Q-16 70 0 70 Q16 70 15 88 Q8 78 0 79 Q-9 78 -15 88 Z" fill="#3a2a1a"/>
+           <g fill="none" stroke="#211c14" stroke-width="1.8" stroke-linecap="round"><path d="M-9 89 q3 3 6 0"/><path d="M3 89 q3 3 6 0"/></g>
+           <circle cx="-10" cy="95" r="3" fill="#c2502a" opacity=".35"/><circle cx="10" cy="95" r="3" fill="#c2502a" opacity=".35"/>
+           <g class="pose pose-120"><path d="M-4 97 q2-2 4 0 q2 2 4 0" fill="none" stroke="#211c14" stroke-width="1.8" stroke-linecap="round"/><path d="M-25 66 q6 9 0 13 q-6-4 0-13" fill="#8fb8ad"/></g>
+           <g class="pose pose-140"><path d="M-4 96 q4 4 8 0" fill="none" stroke="#211c14" stroke-width="1.8" stroke-linecap="round"/><text x="-38" y="76" font-family="Newsreader,Georgia,serif" font-style="italic" font-size="15" fill="#5c7a6e">z</text><text x="-45" y="65" font-family="Newsreader,Georgia,serif" font-style="italic" font-size="11" fill="#5c7a6e">z</text></g>
+           <g class="pose pose-160"><path d="M-4 95 q4 6 8 0 Z" fill="#8a3a20"/><text x="-40" y="74" font-family="Newsreader,Georgia,serif" font-style="italic" font-size="17" fill="#5c7a6e">z</text><text x="-48" y="61" font-family="Newsreader,Georgia,serif" font-style="italic" font-size="12" fill="#5c7a6e">z</text></g>
+         </g>
+         <!-- persona derecha: mismo tamaño, pijama óxido y moño -->
+         <g id="bed-person-r" style="transform:translateX(196px)">
+           <rect x="-26" y="104" width="52" height="70" rx="21" fill="#b85c38"/>
+           <path d="M-8 105 L0 115 L8 105" fill="none" stroke="#f4eee1" stroke-width="2.5" stroke-linecap="round"/>
+           <path d="M-26 136 H26 V153 Q26 174 5 174 H-5 Q-26 174 -26 153 Z" fill="#efe6d2" stroke="#c9b992" stroke-width="1.5"/>
+           <line x1="-26" y1="146" x2="26" y2="146" stroke="#d9a441" stroke-width="3"/>
+           <ellipse cx="-11" cy="176" rx="9" ry="5.5" fill="#faf6ec" stroke="#c9b992" stroke-width="1.5"/>
+           <ellipse cx="11" cy="176" rx="9" ry="5.5" fill="#faf6ec" stroke="#c9b992" stroke-width="1.5"/>
+           <g class="pose pose-120" fill="none" stroke="#a34e2e" stroke-width="10" stroke-linecap="round"><path d="M-23 112 L-27 144"/><path d="M23 112 L27 144"/></g>
+           <g class="pose pose-120" fill="#c68863"><circle cx="-27" cy="148" r="5"/><circle cx="27" cy="148" r="5"/></g>
+           <g class="pose pose-140" fill="none" stroke="#a34e2e" stroke-width="10" stroke-linecap="round"><path d="M23 112 L31 140"/><path d="M-23 114 Q-16 132 -3 137"/></g>
+           <g class="pose pose-140" fill="#c68863"><circle cx="31" cy="144" r="5"/><circle cx="0" cy="137" r="5"/></g>
+           <g class="pose pose-160" fill="none" stroke="#a34e2e" stroke-width="10" stroke-linecap="round"><path d="M23 112 Q40 106 43 90"/><path d="M-23 112 Q-37 118 -41 133"/></g>
+           <g class="pose pose-160" fill="#c68863"><circle cx="43" cy="86" r="5"/><circle cx="-42" cy="137" r="5"/></g>
+           <circle cx="0" cy="88" r="15" fill="#c68863"/>
+           <circle cx="0" cy="69" r="6.5" fill="#241a12"/>
+           <path d="M-15 88 Q-16 70 0 70 Q16 70 15 88 Q8 78 0 79 Q-9 78 -15 88 Z" fill="#241a12"/>
+           <rect x="-17" y="82" width="5" height="19" rx="2.5" fill="#241a12"/><rect x="12" y="82" width="5" height="19" rx="2.5" fill="#241a12"/>
+           <g fill="none" stroke="#211c14" stroke-width="1.8" stroke-linecap="round"><path d="M-9 89 q3 3 6 0"/><path d="M3 89 q3 3 6 0"/></g>
+           <circle cx="-10" cy="95" r="3" fill="#c2502a" opacity=".35"/><circle cx="10" cy="95" r="3" fill="#c2502a" opacity=".35"/>
+           <g class="pose pose-120"><path d="M-4 97 q2-2 4 0 q2 2 4 0" fill="none" stroke="#211c14" stroke-width="1.8" stroke-linecap="round"/><path d="M25 66 q6 9 0 13 q-6-4 0-13" fill="#8fb8ad"/></g>
+           <g class="pose pose-140"><path d="M-4 96 q4 4 8 0" fill="none" stroke="#211c14" stroke-width="1.8" stroke-linecap="round"/><text x="30" y="76" font-family="Newsreader,Georgia,serif" font-style="italic" font-size="15" fill="#5c7a6e">z</text><text x="38" y="65" font-family="Newsreader,Georgia,serif" font-style="italic" font-size="11" fill="#5c7a6e">z</text></g>
+           <g class="pose pose-160"><path d="M-4 95 q4 6 8 0 Z" fill="#8a3a20"/><text x="32" y="74" font-family="Newsreader,Georgia,serif" font-style="italic" font-size="17" fill="#5c7a6e">z</text><text x="41" y="61" font-family="Newsreader,Georgia,serif" font-style="italic" font-size="12" fill="#5c7a6e">z</text></g>
+         </g>
+         <g class="pose pose-120" stroke="#c2502a" stroke-width="2.5" stroke-linecap="round"><path d="M160 134 v-7"/><path d="M151 139 l-5-5"/><path d="M169 139 l5-5"/></g>
+         <text id="bed-play-label" x="160" y="204" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="16" letter-spacing="1" fill="#24423a">140 × 190</text>
+         <line x1="25" y1="214" x2="295" y2="214" stroke="#c2502a" stroke-width="1.5" stroke-dasharray="5 4"/>
+         <text class="dim" x="160" y="234" text-anchor="middle" fill="#c2502a">FONDO ABIERTO 200–230 · PASO POR EL PIE</text>
        </svg>
+       <p class="bed-mood"><span id="bed-mood">«correctamente»</span></p>
+       </div>
        <div class="play-verdict" aria-live="polite">
          <p class="pv-k" id="bed-k">140 cm · la doble estándar</p>
          <p class="pv-t" id="bed-t">70 cm para cada persona</p>
@@ -1999,7 +2059,7 @@ footer nav a:hover{color:var(--mustard)}
 
 <footer>
   <div class="wrap">
-    <span><strong>Cabe<i>Sofá</i></strong> · Comparador de sofás por medida: chaise, modular y sofá cama. Sin venta directa.</span>
+    <span><svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M15 5H7a2 2 0 0 0-2 2v8"/><path d="M33 5h8a2 2 0 0 1 2 2v8"/><path d="M15 43H7a2 2 0 0 1-2-2v-8"/><path d="M33 43h8a2 2 0 0 0 2-2v-8"/></g><g stroke="#e08a63" stroke-width="2" stroke-linecap="round"><line x1="14" y1="11" x2="34" y2="11"/><line x1="14" y1="8.5" x2="14" y2="13.5"/><line x1="34" y1="8.5" x2="34" y2="13.5"/></g><g fill="#d9a441" stroke="#8a5a10" stroke-width="1.6"><rect x="14" y="17" width="20" height="11" rx="3.5"/><rect x="10.5" y="24" width="7" height="12" rx="3"/><rect x="30.5" y="24" width="7" height="12" rx="3"/><rect x="16" y="27" width="16" height="8" rx="2.5" fill="#eabb5f"/></g><g stroke="#8a5a10" stroke-width="2.4" stroke-linecap="round"><line x1="15" y1="37" x2="15" y2="40"/><line x1="33" y1="37" x2="33" y2="40"/></g></svg><strong>Cabe<i>Sofá</i></strong> · Comparador de sofás por medida: chaise, modular y sofá cama. Sin venta directa.</span>
     <nav aria-label="Enlaces legales">
       <a href="#guia-puerta-ascensor">Guía: puerta y ascensor</a>
       <a href="#transparencia">Afiliación</a>
@@ -2366,15 +2426,17 @@ footer nav a:hover{color:var(--mustard)}
     });
   }
   var BED = {
-    "120":["120 cm · doble justa","60 cm para cada persona","Una persona holgada o dos que se quieren mucho. Para <b>invitados ocasionales</b> cumple y el sofá cerrado puede ser más estrecho; como cama frecuente para dos, se queda corta."],
-    "140":["140 cm · la doble estándar","70 cm para cada persona","Dos adultos duermen <b>correctamente</b>. Suele exigir un sofá cerrado en torno a 200–220 cm, brazos y mecanismo incluidos."],
-    "160":["160 cm · dormir con holgura","80 cm para cada persona","Territorio de cama normal: para <b>uso frecuente o cama principal</b>, si el salón admite el sofá cerrado ancho y el fondo abierto generoso."]
+    "120":["120 cm · doble justa","60 cm para cada persona","Una persona holgada o dos que se quieren mucho. Para <b>invitados ocasionales</b> cumple y el sofá cerrado puede ser más estrecho; como cama frecuente para dos, se queda corta.","«codo a codo»",29],
+    "140":["140 cm · la doble estándar","70 cm para cada persona","Dos adultos duermen <b>correctamente</b>. Suele exigir un sofá cerrado en torno a 200–220 cm, brazos y mecanismo incluidos.","«correctamente»",36],
+    "160":["160 cm · dormir con holgura","80 cm para cada persona","Territorio de cama normal: para <b>uso frecuente o cama principal</b>, si el salón admite el sofá cerrado ancho y el fondo abierto generoso.","«cada uno a lo suyo»",48]
   };
   var bedBtns = document.querySelectorAll("[data-bed]");
   if (bedBtns.length) {
     var bRect = document.getElementById("bed-play-rect"), bPL = document.getElementById("bed-pillow-l"),
         bPR = document.getElementById("bed-pillow-r"), bLab = document.getElementById("bed-play-label"),
-        bK = document.getElementById("bed-k"), bT = document.getElementById("bed-t"), bD = document.getElementById("bed-d");
+        bK = document.getElementById("bed-k"), bT = document.getElementById("bed-t"), bD = document.getElementById("bed-d"),
+        bSvg = document.getElementById("bed-play-svg"), bMood = document.getElementById("bed-mood"),
+        bPersL = document.getElementById("bed-person-l"), bPersR = document.getElementById("bed-person-r");
     bedBtns.forEach(function(b){
       b.addEventListener("click", function(){
         var w = parseInt(b.getAttribute("data-bed"), 10), px = w * 1.25, x = 160 - px / 2;
@@ -2384,6 +2446,10 @@ footer nav a:hover{color:var(--mustard)}
         bPR.setAttribute("x", 168); bPR.setAttribute("width", px / 2 - 18);
         bLab.textContent = w + " × 190";
         var v = BED[String(w)]; bK.textContent = v[0]; bT.textContent = v[1]; bD.innerHTML = v[2];
+        if (bSvg) bSvg.setAttribute("data-w", String(w));
+        if (bMood) bMood.textContent = v[3];
+        if (bPersL) bPersL.style.transform = "translateX(" + (160 - v[4]) + "px)";
+        if (bPersR) bPersR.style.transform = "translateX(" + (160 + v[4]) + "px)";
       });
     });
   }
