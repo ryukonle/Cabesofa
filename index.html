@@ -480,6 +480,75 @@ section.block{padding:88px 0;scroll-margin-top:96px}
 .crane-note p b{font-weight:500;color:var(--green-d)}
 @media(max-width:640px){.crane-note{padding:22px}}
 
+
+/* guías: retención — índice, resumen, interactivos, siguiente guía */
+.guide-meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:18px;font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.guide-meta b{color:var(--green-d)}
+.guide-index{position:sticky;top:74px;z-index:30;margin-top:22px;background:rgba(250,246,236,.96);backdrop-filter:blur(8px);border:1.5px solid var(--line-d);border-radius:999px;padding:6px;display:flex;flex-wrap:wrap;gap:4px;box-shadow:0 10px 24px rgba(51,84,74,.14)}
+.guide-index a{flex:1 1 auto;text-align:center;text-decoration:none;font-weight:700;font-size:13px;padding:10px 12px;border-radius:999px;color:var(--green-d);min-height:44px;display:inline-flex;align-items:center;justify-content:center;transition:background .2s,color .2s}
+.guide-index a:hover{background:var(--sand2)}
+.guide-index a.on{background:var(--green);color:var(--bone2)}
+.guide-index a.go{background:var(--mustard);color:var(--ink)}
+.guide-h[id],.guide-sec[id],section[id^="guia-"]{scroll-margin-top:150px}
+.quick20{margin-top:26px;background:var(--bone2);border:1.5px solid var(--green);border-radius:8px;padding:24px 26px;box-shadow:8px 9px 0 rgba(217,164,65,.35)}
+.quick20 .eyebrow{color:var(--rust);margin-bottom:12px}
+.quick20 ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+@media(min-width:860px){.quick20 ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}}
+.quick20 li{font-size:15px;line-height:1.55;color:var(--muted);border-top:1px dashed var(--line-d);padding-top:10px}
+.quick20 li b{color:var(--ink)}
+.quick20 .ok{color:var(--ok);font-weight:800}.quick20 .ko{color:var(--rust);font-weight:800}
+.play{margin-top:52px;border:1.5px solid var(--green);border-radius:8px;background:#f8f2df;box-shadow:12px 14px 0 rgba(51,84,74,.16);padding:26px}
+.play .cap{display:flex;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--green-d);margin-bottom:16px}
+.play h3{font-family:"Newsreader",Georgia,serif;font-weight:500;font-size:clamp(26px,3.6vw,36px);line-height:1.12;margin-bottom:8px}
+.play h3 em{font-style:italic;color:var(--mustard-d)}
+.play .play-sub{color:var(--muted);font-size:15px;line-height:1.6;max-width:62ch;margin-bottom:18px}
+.play-controls{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.play-controls button{border:1.5px solid var(--green);border-radius:999px;background:transparent;color:var(--green-d);padding:11px 18px;font-weight:700;font-size:14.5px;transition:background .2s,color .2s,transform .2s}
+.play-controls button:hover{transform:translateY(-1px)}
+.play-controls button[aria-pressed="true"]{background:var(--mustard);border-color:var(--mustard-d);color:var(--ink)}
+.play-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;align-items:center}
+@media(min-width:860px){.play-grid{grid-template-columns:1.1fr .9fr;gap:32px}}
+.play svg{width:100%;height:auto;display:block}
+.play .dim{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.05em}
+.play-verdict{background:var(--green);color:var(--bone);border-radius:8px;padding:22px 24px;transform:rotate(-.4deg)}
+.play-verdict .pv-k{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mustard);margin-bottom:8px}
+.play-verdict .pv-t{font-family:"Newsreader",Georgia,serif;font-size:26px;line-height:1.2;margin-bottom:8px}
+.play-verdict p{font-size:15px;line-height:1.6;color:#d8e2d6}
+.play-verdict p b{color:var(--mustard);font-weight:600}
+.route-bar{height:8px;border-radius:99px;background:var(--sand);overflow:hidden;margin-bottom:18px}
+.route-bar i{display:block;height:100%;width:20%;background:var(--rust);border-radius:99px;transition:width .5s cubic-bezier(.2,.7,.2,1)}
+#chaise-play-rect,#chaise-play-ghost,#bed-play-rect,#bed-pillow-l,#bed-pillow-r{transition:transform .55s cubic-bezier(.3,.8,.25,1),opacity .35s}
+.matrix{margin-top:6px;border-top:1px solid var(--line-d)}
+.matrix .mrow{display:grid;grid-template-columns:minmax(0,1.55fr) repeat(4,minmax(0,.55fr));gap:6px;align-items:center;padding:13px 2px;border-bottom:1px solid var(--line)}
+.matrix .mrow.head{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-align:center}
+.matrix .mrow.head span:first-child{text-align:left}
+.matrix .mname{font-weight:700;font-size:14.5px;line-height:1.35}
+.matrix .mname small{display:block;font-weight:400;color:var(--muted);font-size:12.5px}
+.matrix .dot{text-align:center;font-size:19px;line-height:1}
+.matrix .dot.full{color:var(--ok)}.matrix .dot.half{color:var(--mustard-d)}.matrix .dot.none{color:#b7a888}
+.matrix-legend{margin-top:12px;font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--muted)}
+.lights{display:flex;gap:8px;margin-bottom:12px}
+.lights i{width:20px;height:20px;border-radius:50%;background:#d8cbb0;border:2px solid rgba(33,28,20,.18);transition:background .3s,transform .3s}
+.lights i.on-r{background:var(--rust);transform:scale(1.15)}
+.lights i.on-a{background:var(--mustard);transform:scale(1.15)}
+.lights i.on-g{background:#3f8a52;transform:scale(1.15)}
+.check-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:24px}
+.copy-check{border:1.5px solid var(--green);border-radius:999px;background:var(--bone2);color:var(--green-d);padding:11px 20px;font-weight:700;font-size:14px;transition:background .2s,color .2s}
+.copy-check:hover{background:var(--green);color:var(--bone2)}
+.check-tools span{font-size:13.5px;color:var(--muted)}
+.mid-cta{margin-top:52px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;background:var(--sand2);border:1.5px dashed var(--green-soft);border-radius:8px;padding:22px 26px}
+.mid-cta p{font-family:"Newsreader",Georgia,serif;font-size:clamp(21px,3vw,27px);line-height:1.25;max-width:34ch}
+.mid-cta p em{font-style:italic;color:var(--green)}
+.mid-cta .btn{flex:none}
+.next-guide{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;justify-content:space-between;text-decoration:none;background:var(--green-d);color:var(--bone);border-radius:8px;padding:26px 30px;transition:transform .25s,background .25s}
+.next-guide:hover{transform:translateY(-2px);background:var(--green)}
+.next-guide .ng-k{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mustard)}
+.next-guide .ng-t{font-family:"Newsreader",Georgia,serif;font-size:clamp(24px,3.6vw,36px);line-height:1.12}
+.next-guide .ng-t em{font-style:italic;color:var(--mustard)}
+.next-guide .ng-arr{font-size:30px;font-weight:800;color:var(--mustard)}
+@media(max-width:640px){.play{padding:20px}.guide-index{top:66px;border-radius:18px}.guide-index a{font-size:12.5px;padding:9px 8px}.next-guide{padding:22px}.mid-cta .btn{width:100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){.route-bar i,#chaise-play-rect,#chaise-play-ghost,#bed-play-rect,#bed-pillow-l,#bed-pillow-r,.lights i,.next-guide,.play-controls button{transition:none}.next-guide:hover,.play-controls button:hover{transform:none}}
+
 /* comprobador */
 .checker{display:grid;grid-template-columns:minmax(0,1fr);gap:38px}
 @media(min-width:920px){.checker{grid-template-columns:1.05fr .95fr;gap:56px;align-items:start}}
@@ -966,12 +1035,18 @@ footer nav a:hover{color:var(--mustard)}
         <p class="guide-kicker"><span class="live">Guía publicada</span><span class="no">03 / Guías · Medir antes de comprar</span></p>
         <h2 class="guide-title" id="guia-titulo">¿Cabe un sofá por tu puerta? <em>Mide</em> <em class="must">antes de comprar.</em></h2>
         <p class="guide-lede">La mayoría de sofás no fracasan en el salón: fracasan en la puerta, en el giro del pasillo o dentro del ascensor. Esta guía no recomienda ningún modelo. Te da <strong>las cinco medidas que hay que tener antes de pagar</strong> y qué pedirle a la tienda para no descubrir el problema con el sofá ya en el rellano.</p>
+      <p class="guide-meta"><span><b>6 min</b> de lectura</span><span>Revisada el <b>22 dic 2026</b></span><span>Sin productos · solo medidas</span></p>
+      <nav class="guide-index" aria-label="Índice de esta guía"><a href="#puerta-medidas">Las 5 medidas</a><a href="#puerta-checklist">Checklist</a><a href="#puerta-faq">Preguntas</a><a href="#encaje" class="go">Comprobar mi hueco →</a></nav>
 
         <div class="answer">
           <p class="eyebrow">Respuesta corta</p>
           <p>Un sofá no cabe por su ancho total. Cabe —o no— por su <b>módulo más grande</b>, su fondo, su alto y los <b>giros</b> del camino.</p>
           <p class="ans-sub">Un modular de 260 cm puede entrar pieza a pieza por una puerta estrecha, y un sofá de una pieza de 190 cm puede quedarse fuera si es alto, profundo y tiene que girar en un pasillo corto. Por eso la pregunta útil no es «¿cuánto mide el sofá?», sino «¿cuánto mide el bulto mayor, ya embalado, y por dónde tiene que pasar?».</p>
         </div>
+      <div class="quick20"><p class="eyebrow">En 20 segundos</p><ul>
+     <li><span class="ok">✓</span> <b>Mide el bulto mayor embalado,</b> no el sofá montado: eso es lo que pasa por tu puerta.</li>
+     <li><span class="ko">✕</span> <b>«Puerta de 70» no es el paso libre.</b> El hueco real, marco a hoja abierta, siempre es menos.</li>
+     <li><span class="ok">✓</span> <b>No entregues el sofá viejo</b> hasta que el nuevo esté dentro. La grúa por el balcón existe.</li></ul></div>
 
         <div class="diagram-sheet">
           <div class="cap"><span>El camino, en planta · esquema</span><span>Puerta · giro · ascensor</span></div>
@@ -1026,7 +1101,43 @@ footer nav a:hover{color:var(--mustard)}
           </div>
         </div>
 
-        <h3 class="guide-h">Las 5 medidas, <em>en orden.</em></h3>
+        <div class="play" id="puerta-recorrido">
+     <div class="cap"><span>El recorrido, paso a paso</span><span>Toca cada tramo</span></div>
+     <h3>De la calle al salón, <em>tramo a tramo.</em></h3>
+     <p class="play-sub">El sofá tiene que superar cinco filtros seguidos. Recórrelos en orden y apunta la medida más estrecha de cada uno: esa es la que manda.</p>
+     <div class="play-controls" role="group" aria-label="Tramos del recorrido de entrega">
+       <button type="button" data-route="0" aria-pressed="true">1 · Puerta</button>
+       <button type="button" data-route="1" aria-pressed="false">2 · Giro</button>
+       <button type="button" data-route="2" aria-pressed="false">3 · Ascensor</button>
+       <button type="button" data-route="3" aria-pressed="false">4 · Hueco</button>
+       <button type="button" data-route="4" aria-pressed="false">5 · Cama abierta</button>
+     </div>
+     <div class="route-bar" aria-hidden="true"><i id="route-progress"></i></div>
+     <div class="play-grid">
+       <svg viewBox="0 0 360 150" role="img" aria-label="Esquema del recorrido de entrega con cinco paradas: puerta, giro, ascensor, hueco y cama abierta">
+         <path d="M36 104 H104 Q128 104 128 80 V58 Q128 34 152 34 H196 Q220 34 220 58 V80 Q220 104 244 104 H324" fill="none" stroke="#c9b992" stroke-width="3" stroke-dasharray="7 6"/>
+         <g id="route-dots" font-family="Archivo,sans-serif" font-weight="800" font-size="15" text-anchor="middle">
+           <circle cx="36" cy="104" r="17" fill="#c2502a"/><text x="36" y="110" fill="#fff7ea">1</text>
+           <circle cx="128" cy="70" r="17" fill="#e9dfc9"/><text x="128" y="76" fill="#5d5546">2</text>
+           <circle cx="196" cy="34" r="17" fill="#e9dfc9"/><text x="196" y="40" fill="#5d5546">3</text>
+           <circle cx="252" cy="104" r="17" fill="#e9dfc9"/><text x="252" y="110" fill="#5d5546">4</text>
+           <circle cx="324" cy="104" r="17" fill="#e9dfc9"/><text x="324" y="110" fill="#5d5546">5</text>
+         </g>
+         <text class="dim" x="42" y="140" text-anchor="middle" fill="#5d5546">PUERTA</text>
+         <text class="dim" x="128" y="112" text-anchor="middle" fill="#5d5546">GIRO</text>
+         <text class="dim" x="196" y="14" text-anchor="middle" fill="#5d5546">ASCENSOR</text>
+         <text class="dim" x="252" y="140" text-anchor="middle" fill="#5d5546">HUECO</text>
+         <text class="dim" x="324" y="140" text-anchor="middle" fill="#5d5546">CAMA</text>
+       </svg>
+       <div class="play-verdict" aria-live="polite">
+         <p class="pv-k" id="route-k">Tramo 1 de 5 · Puerta</p>
+         <p class="pv-t" id="route-t">El paso libre real</p>
+         <p id="route-d">Abre la puerta del todo y mide <b>marco a hoja abierta</b>, manilla incluida, más el alto libre. Hazlo en portal, entrada y salón: la más estrecha decide.</p>
+       </div>
+     </div>
+   </div>
+
+      <h3 class="guide-h" id="puerta-medidas">Las 5 medidas, <em>en orden.</em></h3>
         <p class="guide-intro">Cinta métrica, papel y diez minutos. Apunta cada medida en centímetros y quédate con la más estrecha de cada tramo: esa es la que manda.</p>
         <ol class="measures">
           <li>
@@ -1202,8 +1313,9 @@ footer nav a:hover{color:var(--mustard)}
           <p>A un familiar le pasó justo esto: el sofá nuevo no cabía, el viejo ya se lo habían llevado y acabaron <b>contratando una grúa para meterlo por el balcón</b>. Moraleja: mide todo el recorrido antes de retirar el sofá viejo — y no lo entregues hasta que el nuevo esté dentro.</p>
         </aside>
 
-        <h3 class="guide-h">Antes de pagar: <em>checklist.</em></h3>
+        <h3 class="guide-h" id="puerta-checklist">Antes de pagar: <em>checklist.</em></h3>
         <p class="guide-intro">Con tus cinco medidas apuntadas, esto es lo que hay que confirmar con la tienda —por escrito si puede ser— antes de que el sofá salga del almacén.</p>
+        <div class="check-tools"><button type="button" class="copy-check" data-copy-checklist>Copiar esta checklist</button><span>Para pegarla en tus notas o enviársela a la tienda.</span></div>
         <div class="check-grid">
           <ul class="checklist">
             <li><span><b>Medida del bulto mayor ya embalado</b> (ancho × fondo × alto). El embalaje suma centímetros que la ficha del sofá montado no muestra.</span></li>
@@ -1227,7 +1339,8 @@ footer nav a:hover{color:var(--mustard)}
           </aside>
         </div>
 
-        <h3 class="guide-h">Cómo lo comparará <em>CabeSofá.</em></h3>
+        <div class="mid-cta"><p>¿Ya tienes tus tres medidas? <em>Comprueba el encaje</em> antes de seguir leyendo.</p><a class="btn solid" href="#encaje">Ir al comprobador →</a></div>
+      <h3 class="guide-h" id="puerta-comparara">Cómo lo comparará <em>CabeSofá.</em></h3>
         <p class="guide-intro">Cuando el catálogo esté publicado, cada ficha llevará estos campos junto al precio, para que puedas filtrar por tu puerta y tu ascensor antes de enamorarte de una foto. Si una tienda no publica un dato, la ficha lo dirá en vez de rellenarlo a ojo: un modelo sin bulto mayor conocido no podrá presentarse como «entra por ascensor pequeño».</p>
         <div class="compare-fields" aria-label="Campos de entrada en casa que comparará CabeSofá">
           <span>bulto mayor embalado</span><span>piezas y desmontaje</span><span>brazos desmontables</span>
@@ -1236,7 +1349,7 @@ footer nav a:hover{color:var(--mustard)}
         </div>
         <p class="guide-intro" style="margin-top:20px">El orden será por encaje primero —lo que cabe en tu salón y entra por tu puerta— y después por coste total entregado. La comisión de afiliación, cuando la haya, no moverá ese orden; está explicado en <a href="#transparencia">cómo ganamos dinero</a> y en el <a href="#metodologia">método</a>.</p>
 
-        <h3 class="guide-h">Preguntas <em>frecuentes.</em></h3>
+        <h3 class="guide-h" id="puerta-faq">Preguntas <em>frecuentes.</em></h3>
         <div class="faq">
           <details>
             <summary>¿Cabe un sofá por una puerta de 70 cm?</summary>
@@ -1263,7 +1376,8 @@ footer nav a:hover{color:var(--mustard)}
           </div>
           <a class="btn" href="#encaje">Ir al comprobador →</a>
         </div>
-      </article>
+      <a class="next-guide" href="#guia-chaise"><span><span class="ng-k">Sigue por aquí · Guía 03</span><br><span class="ng-t">Chaise izquierda o derecha: <em>el lado correcto</em></span></span><span class="ng-arr" aria-hidden="true">→</span></a>
+    </article>
     </div>
   </section>
 
@@ -1273,10 +1387,16 @@ footer nav a:hover{color:var(--mustard)}
       <p class="guide-kicker"><span class="live">Guía publicada</span><span class="no">03 / Guías · Chaise longue</span></p>
       <h2 class="guide-title" id="guia-chaise-titulo">Chaise izquierda o derecha: <em>el lado</em> <em class="must">correcto.</em></h2>
       <p class="guide-lede">Es el error más tonto y más caro del chaise longue: pedirlo del lado contrario y descubrirlo con el sofá ya en el salón. Esta guía no recomienda ningún modelo: te enseña a <strong>definir el lado sin ambigüedad</strong>, a distinguir un reversible de verdad de un cojín suelto y a comprobar fondo y paso libre antes de pagar.</p>
+      <p class="guide-meta"><span><b>4 min</b> de lectura</span><span>Revisada el <b>22 dic 2026</b></span><span>Sin productos · solo el lado</span></p>
+      <nav class="guide-index" aria-label="Índice de esta guía"><a href="#chaise-comprobar">Qué comprobar</a><a href="#chaise-checklist">Checklist</a><a href="#chaise-faq">Preguntas</a><a href="#configurador" class="go">Configurar chaise →</a></nav>
       <div class="answer"><p class="eyebrow">Respuesta corta</p>
         <p>El lado se define <b>mirando el sofá de frente</b>, como si fueras a sentarte frente a él — no sentado en él.</p>
         <p class="ans-sub">Si el chaise queda a tu izquierda al mirarlo de frente, es «chaise izquierda» (o chaise a la izquierda). Ojo: no todas las tiendas usan la misma convención, así que no te fíes solo de la palabra: pide siempre el plano o la foto frontal del modelo exacto y confirma por escrito «mirando el sofá de frente, el chaise va a la izquierda/derecha». Esa frase evita el 90&nbsp;% de los disgustos.</p>
       </div>
+      <div class="quick20"><p class="eyebrow">En 20 segundos</p><ul>
+     <li><span class="ok">✓</span> <b>El lado se define de frente</b> al sofá, no sentado en él. Confírmalo por escrito con el plano.</li>
+     <li><span class="ko">✕</span> <b>«Reversible» puede ser un cojín suelto.</b> Pregunta si se cambia en casa sin piezas nuevas.</li>
+     <li><span class="ok">✓</span> <b>Marca el rectángulo con cinta</b> en el suelo y camina el paso por el pie unos días.</li></ul></div>
 
       <div class="diagram-sheet"><div class="cap"><span>El lado, en planta · esquema</span><span>Mirando el sofá de frente</span></div>
         <div class="diagrams">
@@ -1321,7 +1441,33 @@ footer nav a:hover{color:var(--mustard)}
         </div>
       </div>
 
-      <h3 class="guide-h">Qué comprobar, <em>en orden.</em></h3>
+      <div class="play" id="chaise-selector">
+     <div class="cap"><span>Prueba el lado · planta</span><span>Mirando el sofá de frente</span></div>
+     <h3>Izquierda, derecha <em>o reversible.</em></h3>
+     <p class="play-sub">Toca cada opción y mira la planta: así se dibuja tu pedido. Si el plano de la tienda no coincide con esto, pregunta antes de pagar.</p>
+     <div class="play-controls" role="group" aria-label="Lado del chaise">
+       <button type="button" data-chaise="izq" aria-pressed="true">Izquierda</button>
+       <button type="button" data-chaise="der" aria-pressed="false">Derecha</button>
+       <button type="button" data-chaise="rev" aria-pressed="false">Reversible</button>
+     </div>
+     <div class="play-grid">
+       <svg viewBox="0 0 320 215" role="img" aria-label="Planta interactiva de un sofá cuyo chaise cambia de lado según la opción elegida">
+         <line x1="30" y1="36" x2="290" y2="36" stroke="#33544a" stroke-width="9"/><text class="dim" x="34" y="26" fill="#5d5546">PARED</text>
+         <rect x="60" y="36" width="200" height="62" fill="#d9a441" stroke="#8a5a10" stroke-width="2.5"/>
+         <rect id="chaise-play-ghost" x="60" y="98" width="72" height="60" fill="none" stroke="#c2502a" stroke-width="2.5" stroke-dasharray="7 5" opacity="0"/>
+         <rect id="chaise-play-rect" x="60" y="36" width="72" height="122" fill="#eabb5f" stroke="#8a5a10" stroke-width="2.5"/>
+         <text class="dim" id="chaise-play-label" x="96" y="140" text-anchor="middle" fill="#5d4a1e">CHAISE</text>
+         <text class="dim" x="160" y="190" text-anchor="middle" fill="#24423a">TÚ, DE FRENTE ↓</text>
+       </svg>
+       <div class="play-verdict" aria-live="polite">
+         <p class="pv-k" id="chaise-k">Chaise izquierda</p>
+         <p class="pv-t" id="chaise-t">A tu mano izquierda, de frente</p>
+         <p id="chaise-d">En el pedido debe constar: <b>«mirando el sofá de frente, chaise a la izquierda»</b>, con este plano o la foto frontal guardada.</p>
+       </div>
+     </div>
+   </div>
+
+      <h3 class="guide-h" id="chaise-comprobar">Qué comprobar, <em>en orden.</em></h3>
       <p class="guide-intro">Cuatro cosas deciden si el chaise encaja en tu vida y no solo en la foto: el lado, si de verdad se puede cambiar, cuánto se mete en el salón y qué paso deja.</p>
       <ol class="measures">
         <li><span class="mn">1</span><div><h3>El lado, por escrito y con plano</h3><span class="note">Anota: izquierda/derecha mirando el sofá de frente</span>
@@ -1342,8 +1488,9 @@ footer nav a:hover{color:var(--mustard)}
           <li><b>Cruza con la entrega:</b> el módulo del chaise es a menudo el bulto mayor; su medida manda en puerta y ascensor (<a href="#guia-puerta-ascensor">guía de medidas</a>).</li></ul></div></li>
       </ol>
 
-      <h3 class="guide-h">Antes de pagar: <em>checklist.</em></h3>
-      <div class="check-grid">
+      <h3 class="guide-h" id="chaise-checklist">Antes de pagar: <em>checklist.</em></h3>
+      <div class="check-tools"><button type="button" class="copy-check" data-copy-checklist>Copiar esta checklist</button><span>Para pegarla en tus notas o enviársela a la tienda.</span></div>
+        <div class="check-grid">
         <ul class="checklist">
           <li><span><b>Lado confirmado por escrito</b> con plano o foto frontal: «mirando el sofá de frente, chaise a la izquierda/derecha».</span></li>
           <li><span><b>Tipo de reversibilidad claro:</b> reversible en casa, configurable solo al pedir o cojín/pouf suelto.</span></li>
@@ -1361,11 +1508,12 @@ footer nav a:hover{color:var(--mustard)}
         </ul></aside>
       </div>
 
-      <h3 class="guide-h">Cómo lo comparará <em>CabeSofá.</em></h3>
+      <div class="mid-cta"><p>¿Lado claro? <em>Pruébalo en el plano</em> del configurador con tu medida.</p><a class="btn solid" href="#configurador" data-set-type="chaise">Configurar chaise →</a></div>
+      <h3 class="guide-h" id="chaise-comparara">Cómo lo comparará <em>CabeSofá.</em></h3>
       <p class="guide-intro">En cada ficha constarán el lado con su plano, si es reversible de verdad o solo configurable, el fondo total y útil del chaise y las plazas que quedan con alguien tumbado. Si una tienda no aclara la reversibilidad, la ficha lo dirá en vez de repetir su «reversible».</p>
       <div class="compare-fields" aria-label="Campos de chaise que comparará CabeSofá"><span>lado con plano</span><span>reversible real o configurable</span><span>fondo total del chaise</span><span>largo útil</span><span>ancho del módulo</span><span>plazas tumbado</span><span>bulto mayor</span></div>
 
-      <h3 class="guide-h">Preguntas <em>frecuentes.</em></h3>
+      <h3 class="guide-h" id="chaise-faq">Preguntas <em>frecuentes.</em></h3>
       <div class="faq">
         <details><summary>¿Chaise izquierda es mirando el sofá o sentado en él?</summary><p class="faq-a">La convención habitual es <strong>mirando el sofá de frente</strong>: si el chaise queda a tu izquierda, es izquierda. Pero no todas las tiendas la siguen, así que confirma siempre con el plano o la foto frontal del modelo y por escrito. Es un minuto que ahorra una devolución de un bulto enorme.</p></details>
         <details><summary>¿Qué fondo de chaise necesito para tumbarme entero?</summary><p class="faq-a">Compara tu altura con el <strong>largo útil</strong>: fondo total menos el grosor del respaldo y los cojines. Un fondo total de 160&nbsp;cm puede dejar unos 130–140&nbsp;cm útiles según el modelo; si mides 180, los pies asomarán salvo que te apoyes en el brazo. No es un drama para ver una película, pero conviene saberlo antes.</p></details>
@@ -1374,6 +1522,7 @@ footer nav a:hover{color:var(--mustard)}
 
       <div class="guide-cta"><div><h3>¿Ya sabes tu lado?</h3><p>Prueba el chaise en el configurador: elige tipo, medida y lado, y mira el plano con cotas antes de buscar modelos.</p></div>
       <a class="btn" href="#configurador" data-set-type="chaise">Configurar chaise →</a></div>
+    <a class="next-guide" href="#guia-cama-real"><span><span class="ng-k">Sigue por aquí · Guía 02</span><br><span class="ng-t">Cama real 120, 140 o 160: <em>qué duerme de verdad</em></span></span><span class="ng-arr" aria-hidden="true">→</span></a>
     </article></div>
   </section>
 
@@ -1383,10 +1532,16 @@ footer nav a:hover{color:var(--mustard)}
       <p class="guide-kicker"><span class="live">Guía publicada</span><span class="no">03 / Guías · Sofá cama</span></p>
       <h2 class="guide-title" id="guia-cama-titulo">Cama real 120, 140 o 160: <em>qué duerme</em> <em class="must">de verdad.</em></h2>
       <p class="guide-lede">«2 plazas» no es una medida y «cama de matrimonio» tampoco. Lo que duerme es el colchón útil en centímetros. Esta guía no recomienda ningún modelo: te explica <strong>qué significa cada ancho</strong>, cuánto importa el largo y el grosor, y qué fondo abierto necesitas para que la cama no se coma el salón.</p>
+      <p class="guide-meta"><span><b>4 min</b> de lectura</span><span>Revisada el <b>22 dic 2026</b></span><span>Sin productos · solo centímetros</span></p>
+      <nav class="guide-index" aria-label="Índice de esta guía"><a href="#cama-anchos">Cada ancho</a><a href="#cama-checklist">Checklist</a><a href="#cama-faq">Preguntas</a><a href="#encaje" class="go">¿Cabe abierta? →</a></nav>
       <div class="answer"><p class="eyebrow">Respuesta corta</p>
         <p><b>120</b> es doble justa, <b>140</b> es la doble estándar de invitados y <b>160</b> ya es dormir con holgura — si tu salón lo admite abierto.</p>
         <p class="ans-sub">El ancho manda, pero no viene solo: largo 190 o 200, grosor del colchón y fondo abierto deciden si esa cama sirve para invitados ocasionales o para dormir a menudo. Y cada centímetro extra de cama exige más ancho total de sofá cerrado: brazos y mecanismo también ocupan.</p>
       </div>
+      <div class="quick20"><p class="eyebrow">En 20 segundos</p><ul>
+     <li><span class="ok">✓</span> <b>140 × 190 es la doble estándar</b> de invitados; 120 es justa y 160, holgada.</li>
+     <li><span class="ko">✕</span> <b>«2 plazas» no es una medida.</b> Exige el colchón útil en centímetros y su grosor.</li>
+     <li><span class="ok">✓</span> <b>Mide el fondo abierto</b> desde la pared y deja paso por el pie de la cama.</li></ul></div>
 
       <div class="diagram-sheet"><div class="cap"><span>La cama, a escala · esquema</span><span>Ancho · largo · fondo abierto</span></div>
         <div class="diagrams">
@@ -1437,7 +1592,36 @@ footer nav a:hover{color:var(--mustard)}
         </div>
       </div>
 
-      <h3 class="guide-h">Cada ancho, <em>sin maquillaje.</em></h3>
+      <div class="play" id="cama-comparador">
+     <div class="cap"><span>Comparador a escala · planta</span><span>Ancho útil del colchón</span></div>
+     <h3>120, 140 o 160: <em>míralo, no lo imagines.</em></h3>
+     <p class="play-sub">La cama cambia a escala real entre opciones. Fíjate en lo que queda para cada persona: ahí se nota cada 20&nbsp;cm.</p>
+     <div class="play-controls" role="group" aria-label="Ancho de cama en centímetros">
+       <button type="button" data-bed="120" aria-pressed="false">120 cm</button>
+       <button type="button" data-bed="140" aria-pressed="true">140 cm</button>
+       <button type="button" data-bed="160" aria-pressed="false">160 cm</button>
+     </div>
+     <div class="play-grid">
+       <svg viewBox="0 0 320 215" role="img" aria-label="Planta interactiva de una cama de sofá cama cuyo ancho cambia a escala entre 120, 140 y 160 centímetros">
+         <line x1="25" y1="24" x2="295" y2="24" stroke="#33544a" stroke-width="8"/><text class="dim" x="29" y="15" fill="#5d5546">PARED</text>
+         <rect x="45" y="24" width="230" height="42" fill="#d9a441" stroke="#8a5a10" stroke-width="2.5"/>
+         <text class="dim" x="160" y="50" text-anchor="middle" fill="#5d4a1e">SOFÁ CERRADO</text>
+         <rect id="bed-play-rect" x="72.5" y="66" width="175" height="104" fill="#faf6ec" stroke="#c2502a" stroke-width="2.5"/>
+         <rect id="bed-pillow-l" x="82" y="76" width="72" height="26" rx="5" fill="#efe6d2" stroke="#c9b992" stroke-width="1.5"/>
+         <rect id="bed-pillow-r" x="166" y="76" width="72" height="26" rx="5" fill="#efe6d2" stroke="#c9b992" stroke-width="1.5"/>
+         <text id="bed-play-label" x="160" y="140" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="24" fill="#24423a">140 × 190</text>
+         <line x1="25" y1="170" x2="295" y2="170" stroke="#c2502a" stroke-width="1.5" stroke-dasharray="5 4"/>
+         <text class="dim" x="160" y="192" text-anchor="middle" fill="#c2502a">FONDO ABIERTO 200–230 · PASO POR EL PIE</text>
+       </svg>
+       <div class="play-verdict" aria-live="polite">
+         <p class="pv-k" id="bed-k">140 cm · la doble estándar</p>
+         <p class="pv-t" id="bed-t">70 cm para cada persona</p>
+         <p id="bed-d">Dos adultos duermen <b>correctamente</b>. Suele exigir un sofá cerrado en torno a 200–220&nbsp;cm, brazos y mecanismo incluidos.</p>
+       </div>
+     </div>
+   </div>
+
+      <h3 class="guide-h" id="cama-anchos">Cada ancho, <em>sin maquillaje.</em></h3>
       <ol class="measures">
         <li><span class="mn">120</span><div><h3>120 cm: doble justa</h3><span class="note">Para: una persona holgada o dos que se quieren mucho</span>
           <p>Son 60&nbsp;cm por persona: menos que una cama individual estrecha para cada uno. Para <strong>invitados ocasionales</strong> y una o dos noches cumple, y a cambio el sofá cerrado puede ser más estrecho — a veces la única opción en salones pequeños. Como cama frecuente para dos, se queda corta: se nota en hombros, en vueltas y en la barra o el pliegue central si el mecanismo lo tiene.</p></div></li>
@@ -1452,8 +1636,9 @@ footer nav a:hover{color:var(--mustard)}
           <li><b>Cruza los números:</b> cama ancha con sofá cerrado estrecho no cuadra; si la ficha no explica dónde van los brazos, pregunta.</li></ul></div></li>
       </ol>
 
-      <h3 class="guide-h">Antes de pagar: <em>checklist.</em></h3>
-      <div class="check-grid">
+      <h3 class="guide-h" id="cama-checklist">Antes de pagar: <em>checklist.</em></h3>
+      <div class="check-tools"><button type="button" class="copy-check" data-copy-checklist>Copiar esta checklist</button><span>Para pegarla en tus notas o enviársela a la tienda.</span></div>
+        <div class="check-grid">
         <ul class="checklist">
           <li><span><b>Cama útil en centímetros</b> (ancho × largo), no «plazas» ni «matrimonio» a secas.</span></li>
           <li><span><b>Grosor y tipo de colchón,</b> y si se puede sustituir cuando se gaste.</span></li>
@@ -1471,11 +1656,12 @@ footer nav a:hover{color:var(--mustard)}
         </ul></aside>
       </div>
 
-      <h3 class="guide-h">Cómo lo comparará <em>CabeSofá.</em></h3>
+      <div class="mid-cta"><p>¿Ancho elegido? <em>Comprueba si cabe abierta</em> en tu salón.</p><a class="btn solid" href="#encaje">Ir al comprobador →</a></div>
+      <h3 class="guide-h" id="cama-comparara">Cómo lo comparará <em>CabeSofá.</em></h3>
       <p class="guide-intro">Cada ficha llevará cama útil, grosor y tipo de colchón, fondo abierto y uso recomendado según mecanismo. Si la cama real no consta en centímetros, el modelo baja o queda fuera: sin ese dato no hay comparación posible, y el coste por m² de cama lo dejará en evidencia.</p>
       <div class="compare-fields" aria-label="Campos de cama que comparará CabeSofá"><span>cama útil en cm</span><span>grosor del colchón</span><span>fondo abierto</span><span>mecanismo y uso</span><span>ancho cerrado que exige</span><span>coste por m² de cama</span></div>
 
-      <h3 class="guide-h">Preguntas <em>frecuentes.</em></h3>
+      <h3 class="guide-h" id="cama-faq">Preguntas <em>frecuentes.</em></h3>
       <div class="faq">
         <details><summary>¿140 × 190 es suficiente para dos adultos?</summary><p class="faq-a">Sí, como <strong>doble estándar de invitados</strong>: duermen dos correctamente. Para uso diario prolongado, 160&nbsp;cm y un colchón grueso se notan mucho; para visitas de fin de semana, 140 cumple de sobra si el colchón es decente.</p></details>
         <details><summary>¿Qué ancho de sofá necesito para una cama de 140?</summary><p class="faq-a">Depende de brazos y mecanismo, pero lo habitual es un cerrado en torno a <strong>200–220&nbsp;cm</strong>. Si una ficha promete cama de 140 en un sofá de 180, pide el despiece: o los brazos son mínimos, o la cama útil es menor de lo anunciado.</p></details>
@@ -1484,6 +1670,7 @@ footer nav a:hover{color:var(--mustard)}
 
       <div class="guide-cta"><div><h3>¿Cabe abierta en tu salón?</h3><p>Mete tu hueco y tu largo libre en el comprobador y te decimos qué tamaño buscar y qué vigilar antes de enamorarte de una foto.</p></div>
       <a class="btn" href="#encaje">Ir al comprobador →</a></div>
+    <a class="next-guide" href="#guia-antimanchas"><span><span class="ng-k">Sigue por aquí · Guía 06</span><br><span class="ng-t">Antimanchas y desenfundable: <em>niños y mascotas</em></span></span><span class="ng-arr" aria-hidden="true">→</span></a>
     </article></div>
   </section>
 
@@ -1493,10 +1680,16 @@ footer nav a:hover{color:var(--mustard)}
       <p class="guide-kicker"><span class="live">Guía publicada</span><span class="no">03 / Guías · Tejido y cuidado</span></p>
       <h2 class="guide-title" id="guia-antimanchas-titulo">Antimanchas y desenfundable: <em>niños, mascotas</em> <em class="must">y vida real.</em></h2>
       <p class="guide-lede">«Antimanchas» es la palabra más estirada de las fichas de sofá. Puede significar un tratamiento que repele el café unos segundos o una funda que se quita y entra en la lavadora. Esta guía no recomienda ningún modelo: te enseña a <strong>distinguir los cuatro conceptos</strong> y qué preguntar antes de pagar si en casa hay niños, perro o gato.</p>
+      <p class="guide-meta"><span><b>4 min</b> de lectura</span><span>Revisada el <b>22 dic 2026</b></span><span>Sin productos · solo tejido</span></p>
+      <nav class="guide-index" aria-label="Índice de esta guía"><a href="#tejido-conceptos">Cuatro conceptos</a><a href="#tejido-checklist">Checklist</a><a href="#tejido-faq">Preguntas</a><a href="#encaje" class="go">Comprobar encaje →</a></nav>
       <div class="answer"><p class="eyebrow">Respuesta corta</p>
         <p>Lo que salva un sofá con niños o mascotas no es la palabra «antimanchas»: es poder <b>quitar la funda y lavarla</b>, o al menos limpiarla de verdad.</p>
         <p class="ans-sub">El tratamiento repelente ayuda con un derrame si actúas rápido, pero no resiste barro, vómito, pelo incrustado ni el desgaste de cada día. La combinación ganadora suele ser tejido tratado + fundas desenfundables y lavables + fundas de repuesto disponibles. Si solo hay tratamiento y la funda no se quita, la primera mancha seria se queda a vivir.</p>
       </div>
+      <div class="quick20"><p class="eyebrow">En 20 segundos</p><ul>
+     <li><span class="ok">✓</span> <b>Lo que salva el sofá</b> es quitar la funda y lavarla, no la palabra «antimanchas».</li>
+     <li><span class="ko">✕</span> <b>Repelente ≠ indestructible:</b> gana segundos ante un derrame y se desgasta con el uso.</li>
+     <li><span class="ok">✓</span> <b>Pregunta por la funda de repuesto</b> antes de pagar: es el seguro de vida del sofá.</li></ul></div>
 
       <div class="diagram-sheet"><div class="cap"><span>El tejido, de cerca · esquema</span><span>Repelente · desenfundable · lavable</span></div>
         <div class="diagrams">
@@ -1539,7 +1732,33 @@ footer nav a:hover{color:var(--mustard)}
         </div>
       </div>
 
-      <h3 class="guide-h">Cuatro palabras, <em>cuatro cosas.</em></h3>
+      <div class="play" id="tejido-matriz">
+     <div class="cap"><span>Matriz del tejido · esquema</span><span>Qué resuelve cada cosa</span></div>
+     <h3>Cuatro conceptos, <em>cuatro trabajos distintos.</em></h3>
+     <p class="play-sub">Ninguna palabra lo hace todo. Mira qué cubre cada una y elige según tu casa, no según el eslogan de la ficha.</p>
+     <div class="matrix" role="table" aria-label="Matriz de qué resuelve cada concepto de tejido: repelente, desenfundable, lavable a máquina y funda de repuesto, frente a derrame, suciedad diaria, pelo y barro, y desgaste con los años">
+       <div class="mrow head" role="row"><span>Concepto</span><span>Derrame</span><span>Suciedad diaria</span><span>Pelo / barro</span><span>Años</span></div>
+       <div class="mrow" role="row"><span class="mname">Repelente<small>tratamiento antimanchas</small></span><span class="dot full" title="Lo resuelve bien">●</span><span class="dot half" title="Ayuda a medias">◐</span><span class="dot none" title="No lo resuelve">○</span><span class="dot half" title="Se desgasta">◐</span></div>
+       <div class="mrow" role="row"><span class="mname">Desenfundable<small>total, no solo cojines</small></span><span class="dot half" title="Ayuda a medias">◐</span><span class="dot full" title="Lo resuelve bien">●</span><span class="dot full" title="Lo resuelve bien">●</span><span class="dot half" title="Ayuda a medias">◐</span></div>
+       <div class="mrow" role="row"><span class="mname">Lavable a máquina<small>a 30°, sin encoger</small></span><span class="dot full" title="Lo resuelve bien">●</span><span class="dot full" title="Lo resuelve bien">●</span><span class="dot full" title="Lo resuelve bien">●</span><span class="dot half" title="Ayuda a medias">◐</span></div>
+       <div class="mrow" role="row"><span class="mname">Funda de repuesto<small>se vende suelta</small></span><span class="dot half" title="Ayuda a medias">◐</span><span class="dot half" title="Ayuda a medias">◐</span><span class="dot half" title="Ayuda a medias">◐</span><span class="dot full" title="Lo resuelve bien">●</span></div>
+     </div>
+     <p class="matrix-legend">● lo resuelve &nbsp; ◐ ayuda a medias &nbsp; ○ no lo resuelve</p>
+     <h3 style="margin-top:34px">Semáforo según <em>tu casa.</em></h3>
+     <div class="play-controls" role="group" aria-label="Quién usa el sofá en casa" style="margin-top:14px">
+       <button type="button" data-life="ninos" aria-pressed="true">Niños pequeños</button>
+       <button type="button" data-life="mascotas" aria-pressed="false">Perro o gato</button>
+       <button type="button" data-life="adultos" aria-pressed="false">Solo adultos</button>
+     </div>
+     <div class="play-verdict" aria-live="polite">
+       <div class="lights" aria-hidden="true"><i id="light-r"></i><i id="light-a" class="on-a"></i><i id="light-g"></i></div>
+       <p class="pv-k" id="life-k">Niños pequeños · ámbar</p>
+       <p class="pv-t" id="life-t">Desenfundable lavable, imprescindible</p>
+       <p id="life-d">El repelente ayuda en el derrame de hoy, pero <b>la funda lavable a máquina</b> resuelve el de hoy, el de mañana y el olor acumulado. Color que disimule entre lavados.</p>
+     </div>
+   </div>
+
+      <h3 class="guide-h" id="tejido-conceptos">Cuatro palabras, <em>cuatro cosas.</em></h3>
       <ol class="measures">
         <li><span class="mn">1</span><div><h3>Antimanchas / repelente</h3><span class="note">Pregunta: ¿qué tratamiento es y cuánto dura?</span>
           <p>Es un <strong>acabado aplicado al tejido</strong> que retrasa que el líquido empape y facilita limpiarlo con un paño húmedo. Bien para café, zumo o vino si actúas en el momento. Sus límites: no hace nada contra barro seco, grasa, rotulador o el roce diario, y el efecto <strong>se desgasta con el uso y los lavados</strong> — pregunta si se puede reaplicar y si la garantía de manchas cubre algo concreto o solo es un eslogan.</p></div></li>
@@ -1553,9 +1772,10 @@ footer nav a:hover{color:var(--mustard)}
           <p>El seguro de vida del sofá: poder comprar <strong>otra funda</strong> —para rotar mientras una se lava, cambiar de color o sustituir la que un cachorro decida jubilar—. No todas las tiendas las venden sueltas ni las mantienen años. Pregunta disponibilidad, precio orientativo y si el tejido seguirá en catálogo; una funda de repuesto barata cambia por completo el riesgo de elegir un color claro.</p></div></li>
       </ol>
 
-      <h3 class="guide-h">Antes de pagar: <em>checklist.</em></h3>
+      <h3 class="guide-h" id="tejido-checklist">Antes de pagar: <em>checklist.</em></h3>
       <p class="guide-intro">Con niños o mascotas, estas preguntas valen más que cualquier «tejido premium» de la ficha. Pide las respuestas por escrito si puedes.</p>
-      <div class="check-grid">
+      <div class="check-tools"><button type="button" class="copy-check" data-copy-checklist>Copiar esta checklist</button><span>Para pegarla en tus notas o enviársela a la tienda.</span></div>
+        <div class="check-grid">
         <ul class="checklist">
           <li><span><b>Qué significa «antimanchas» aquí:</b> tratamiento repelente, tejido técnico o solo marketing, y cuánto dura.</span></li>
           <li><span><b>Qué se desenfunda de verdad:</b> cojines solo o también brazos, respaldo y estructura.</span></li>
@@ -1573,11 +1793,12 @@ footer nav a:hover{color:var(--mustard)}
         </ul></aside>
       </div>
 
-      <h3 class="guide-h">Cómo lo comparará <em>CabeSofá.</em></h3>
+      <div class="mid-cta"><p>Tejido claro. <em>¿Y las medidas?</em> Comprueba hueco, fondo y puerta.</p><a class="btn solid" href="#encaje">Ir al comprobador →</a></div>
+      <h3 class="guide-h" id="tejido-comparara">Cómo lo comparará <em>CabeSofá.</em></h3>
       <p class="guide-intro">En cada ficha constarán tratamiento antimanchas, qué se desenfunda, cómo se lava y si hay fundas de repuesto, con la misma seriedad que las cotas. Si la tienda solo dice «antimanchas» sin explicar qué es, la ficha lo señalará en vez de repetirlo.</p>
       <div class="compare-fields" aria-label="Campos de tejido que comparará CabeSofá"><span>tratamiento antimanchas</span><span>desenfundable total o cojines</span><span>lavado y temperatura</span><span>fundas de repuesto</span><span>tejido y trama</span><span>garantía de manchas</span></div>
 
-      <h3 class="guide-h">Preguntas <em>frecuentes.</em></h3>
+      <h3 class="guide-h" id="tejido-faq">Preguntas <em>frecuentes.</em></h3>
       <div class="faq">
         <details><summary>¿Antimanchas o desenfundable: qué priorizo con niños?</summary><p class="faq-a">Si tienes que elegir, <strong>desenfundable y lavable a máquina</strong>: el repelente ayuda en el derrame de hoy, pero la funda lavable resuelve el de hoy, el de mañana y el olor acumulado. Lo ideal es ambas cosas, porque el tratamiento evita que la mancha penetre antes del lavado.</p></details>
         <details><summary>¿Qué tejido aguanta mejor a un perro que sube al sofá?</summary><p class="faq-a">Tejido de <strong>trama cerrada, liso y desenfundable lavable</strong>, en un color que disimule el pelo de tu perro entre lavados. Evita bucles sueltos que se enganchen con las uñas y pregunta por fundas de repuesto: con perro, es cuestión de tiempo necesitarla.</p></details>
@@ -1586,6 +1807,7 @@ footer nav a:hover{color:var(--mustard)}
 
       <div class="guide-cta"><div><h3>Tejido claro, medidas claras.</h3><p>Cuando sepas qué funda necesitas, comprueba que el sofá cabe: hueco, fondo y puerta en el comprobador de encaje.</p></div>
       <a class="btn" href="#encaje">Ir al comprobador →</a></div>
+    <a class="next-guide" href="#guia-puerta-ascensor"><span><span class="ng-k">Vuelve al principio · Guía 01</span><br><span class="ng-t">¿Cabe un sofá por tu puerta? <em>Mide antes de comprar</em></span></span><span class="ng-arr" aria-hidden="true">→</span></a>
     </article></div>
   </section>
 
@@ -2097,6 +2319,121 @@ footer nav a:hover{color:var(--mustard)}
   }
   [cPrecio, cEnvio, cAncho, cLargo].forEach(function(el){ el.addEventListener("input", updateCalc); });
   updateCalc();
+  /* ---------- guías: interactivos de retención ---------- */
+  var ROUTE = [
+    ["Tramo 1 de 5 · Puerta","El paso libre real","Abre la puerta del todo y mide <b>marco a hoja abierta</b>, manilla incluida, más el alto libre. Hazlo en portal, entrada y salón: la más estrecha decide."],
+    ["Tramo 2 de 5 · Giro","Donde se quedan los sofás","En la esquina el bulto va en diagonal: manda su <b>largo y su fondo</b>. Mide el pasillo y el largo libre antes y después de cada giro, radiadores incluidos."],
+    ["Tramo 3 de 5 · Ascensor","Dos filtros seguidos","Primero la <b>puerta libre</b> del ascensor; después la <b>cabina por dentro</b> —ancho, fondo y alto— con la puerta cerrada. La diagonal no es una promesa."],
+    ["Tramo 4 de 5 · Hueco","Ya dentro, tiene que vivir","Ancho del hueco con unos centímetros de margen y <b>largo libre desde la pared</b> para el chaise o la cama abierta, sin bloquear enchufes ni radiadores."],
+    ["Tramo 5 de 5 · Cama abierta","Cerrado engaña","Si es sofá cama, el fondo abierto puede llegar a <b>200–230 cm</b> según el mecanismo. Deja paso por el pie o cada noche será una gincana."]
+  ];
+  var routeBtns = document.querySelectorAll("[data-route]");
+  if (routeBtns.length) {
+    var rK = document.getElementById("route-k"), rT = document.getElementById("route-t"),
+        rD = document.getElementById("route-d"), rBar = document.getElementById("route-progress"),
+        rDots = document.querySelectorAll("#route-dots circle"), rNums = document.querySelectorAll("#route-dots text");
+    routeBtns.forEach(function(b){
+      b.addEventListener("click", function(){
+        var i = parseInt(b.getAttribute("data-route"), 10);
+        routeBtns.forEach(function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+        rK.textContent = ROUTE[i][0]; rT.textContent = ROUTE[i][1]; rD.innerHTML = ROUTE[i][2];
+        rBar.style.width = ((i + 1) * 20) + "%";
+        rDots.forEach(function(c, j){ c.setAttribute("fill", j === i ? "#c2502a" : (j < i ? "#d9a441" : "#e9dfc9")); });
+        rNums.forEach(function(t, j){ t.setAttribute("fill", j <= i ? "#fff7ea" : "#5d5546"); });
+      });
+    });
+  }
+  var CHAISE = {
+    izq:["Chaise izquierda","A tu mano izquierda, de frente","En el pedido debe constar: <b>«mirando el sofá de frente, chaise a la izquierda»</b>, con este plano o la foto frontal guardada.",0,false],
+    der:["Chaise derecha","A tu mano derecha, de frente","El espejo exacto. Comprueba que no corte el paso al balcón o a la puerta: <b>ese recorrido manda</b> sobre la foto bonita.",128,false],
+    rev:["Reversible de verdad","Hoy izquierda, mañana derecha","El módulo se mueve en casa <b>sin piezas nuevas</b> (en discontinuo, su otra posición). Si solo se elige al pedirlo, es configurable, no reversible.",0,true]
+  };
+  var chaiseBtns = document.querySelectorAll("[data-chaise]");
+  if (chaiseBtns.length) {
+    var cRect = document.getElementById("chaise-play-rect"), cGhost = document.getElementById("chaise-play-ghost"),
+        cLabel = document.getElementById("chaise-play-label"),
+        cK = document.getElementById("chaise-k"), cT = document.getElementById("chaise-t"), cD = document.getElementById("chaise-d");
+    chaiseBtns.forEach(function(b){
+      b.addEventListener("click", function(){
+        var v = CHAISE[b.getAttribute("data-chaise")];
+        chaiseBtns.forEach(function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+        cRect.style.transform = "translateX(" + v[3] + "px)";
+        cLabel.style.transform = "translateX(" + v[3] + "px)";
+        cGhost.style.transform = "translateX(128px)";
+        cGhost.style.opacity = v[4] ? "1" : "0";
+        cK.textContent = v[0]; cT.textContent = v[1]; cD.innerHTML = v[2];
+      });
+    });
+  }
+  var BED = {
+    "120":["120 cm · doble justa","60 cm para cada persona","Una persona holgada o dos que se quieren mucho. Para <b>invitados ocasionales</b> cumple y el sofá cerrado puede ser más estrecho; como cama frecuente para dos, se queda corta."],
+    "140":["140 cm · la doble estándar","70 cm para cada persona","Dos adultos duermen <b>correctamente</b>. Suele exigir un sofá cerrado en torno a 200–220 cm, brazos y mecanismo incluidos."],
+    "160":["160 cm · dormir con holgura","80 cm para cada persona","Territorio de cama normal: para <b>uso frecuente o cama principal</b>, si el salón admite el sofá cerrado ancho y el fondo abierto generoso."]
+  };
+  var bedBtns = document.querySelectorAll("[data-bed]");
+  if (bedBtns.length) {
+    var bRect = document.getElementById("bed-play-rect"), bPL = document.getElementById("bed-pillow-l"),
+        bPR = document.getElementById("bed-pillow-r"), bLab = document.getElementById("bed-play-label"),
+        bK = document.getElementById("bed-k"), bT = document.getElementById("bed-t"), bD = document.getElementById("bed-d");
+    bedBtns.forEach(function(b){
+      b.addEventListener("click", function(){
+        var w = parseInt(b.getAttribute("data-bed"), 10), px = w * 1.25, x = 160 - px / 2;
+        bedBtns.forEach(function(x2){ x2.setAttribute("aria-pressed", x2 === b ? "true" : "false"); });
+        bRect.setAttribute("x", x); bRect.setAttribute("width", px);
+        bPL.setAttribute("x", x + 10); bPL.setAttribute("width", px / 2 - 18);
+        bPR.setAttribute("x", 168); bPR.setAttribute("width", px / 2 - 18);
+        bLab.textContent = w + " × 190";
+        var v = BED[String(w)]; bK.textContent = v[0]; bT.textContent = v[1]; bD.innerHTML = v[2];
+      });
+    });
+  }
+  var LIFE = {
+    ninos:["Niños pequeños · ámbar","Desenfundable lavable, imprescindible","El repelente ayuda en el derrame de hoy, pero <b>la funda lavable a máquina</b> resuelve el de hoy, el de mañana y el olor acumulado. Color que disimule entre lavados.","a"],
+    mascotas:["Perro o gato · rojo si no se desenfunda","Trama cerrada y funda que se quite","Evita bucles que se enganchen con las uñas y pregunta por <b>fundas de repuesto</b>: con mascota que sube al sofá, es cuestión de tiempo necesitarla. Brazos y respaldo también deben desenfundarse.","r"],
+    adultos:["Solo adultos · verde","El repelente puede bastar","Sin niños ni mascotas, un buen tratamiento antimanchas y limpieza inmediata suelen ser suficientes. Aun así, <b>desenfundable</b> alarga la vida del sofá años.","g"]
+  };
+  var lifeBtns = document.querySelectorAll("[data-life]");
+  if (lifeBtns.length) {
+    var lK = document.getElementById("life-k"), lT = document.getElementById("life-t"), lD = document.getElementById("life-d");
+    var lights = {r:document.getElementById("light-r"), a:document.getElementById("light-a"), g:document.getElementById("light-g")};
+    lifeBtns.forEach(function(b){
+      b.addEventListener("click", function(){
+        var v = LIFE[b.getAttribute("data-life")];
+        lifeBtns.forEach(function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+        lK.textContent = v[0]; lT.textContent = v[1]; lD.innerHTML = v[2];
+        Object.keys(lights).forEach(function(k){ lights[k].className = k === v[3] ? "on-" + k : ""; });
+      });
+    });
+  }
+  /* copiar checklist de cada guía */
+  document.querySelectorAll("[data-copy-checklist]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var art = btn.closest("article");
+      var title = art ? art.querySelector(".guide-title").textContent.trim() : "CabeSofá";
+      var items = art ? Array.prototype.map.call(art.querySelectorAll(".checklist li"), function(li){ return "☐ " + li.textContent.trim().replace(/\s+/g, " "); }) : [];
+      var text = "CabeSofá — " + title + "\n\n" + items.join("\n");
+      function done(){ btn.textContent = "✓ Checklist copiada"; setTimeout(function(){ btn.textContent = "Copiar esta checklist"; }, 2600); }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, function(){ btn.textContent = "No se pudo copiar"; });
+      } else { btn.textContent = "Copia no disponible aquí"; }
+    });
+  });
+  /* índice de guía: marcar la sección visible */
+  if ("IntersectionObserver" in window) {
+    var idxLinks = {};
+    document.querySelectorAll(".guide-index a[href^='#']").forEach(function(a){ idxLinks[a.getAttribute("href").slice(1)] = a; });
+    var ioIdx = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if (e.isIntersecting && idxLinks[e.target.id]) {
+          var nav = idxLinks[e.target.id].closest(".guide-index");
+          nav.querySelectorAll("a").forEach(function(a){ a.classList.remove("on"); });
+          idxLinks[e.target.id].classList.add("on");
+        }
+      });
+    }, {rootMargin:"-30% 0px -55% 0px"});
+    Object.keys(idxLinks).forEach(function(id){ var el = document.getElementById(id); if (el) ioIdx.observe(el); });
+  }
+
 })();
 </script>
 </body>
