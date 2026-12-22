@@ -220,9 +220,14 @@ section.block{padding:88px 0;scroll-margin-top:96px}
   .type-card.feature{grid-row:span 2}
 }
 .type-card{
+  position:relative;cursor:pointer;
   background:var(--bone2);border:1.5px solid var(--line-d);border-radius:8px;
   padding:28px;display:flex;flex-direction:column;gap:12px;
+  transition:transform .25s,border-color .25s,box-shadow .25s;
 }
+.type-card:hover{transform:translateY(-3px);border-color:var(--green);box-shadow:0 14px 28px rgba(51,84,74,.16)}
+.type-card:focus-within{outline:3px solid var(--rust);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.type-card,.type-card .t-go{transition:none}.type-card:hover,.type-card:hover .t-go{transform:none}}
 .type-card.feature{background:var(--green);border-color:var(--green);color:var(--bone)}
 .type-card .t-no{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--rust);font-weight:600}
 .type-card.feature .t-no{color:var(--mustard)}
@@ -238,12 +243,18 @@ section.block{padding:88px 0;scroll-margin-top:96px}
 }
 .type-card.feature .t-data span{border-color:rgba(244,238,225,.45);color:var(--bone)}
 .type-card .t-go{
-  align-self:flex-start;margin-top:6px;font-weight:700;font-size:13.5px;
-  text-transform:uppercase;letter-spacing:.05em;text-decoration:none;color:var(--rust);
-  padding:10px 0;min-height:44px;display:inline-flex;align-items:center;gap:8px;
+  align-self:stretch;justify-content:space-between;margin-top:14px;
+  font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:.05em;
+  text-decoration:none;color:var(--bone2);background:var(--green);
+  border:1.5px solid var(--green);border-radius:999px;
+  padding:15px 20px;min-height:54px;display:inline-flex;align-items:center;gap:10px;
+  transition:transform .25s,background .25s,color .25s,border-color .25s;
 }
-.type-card.feature .t-go{color:var(--mustard)}
-.type-card .t-go:hover{text-decoration:underline}
+.type-card .t-go::after{content:"";position:absolute;inset:0;border-radius:8px}
+.type-card .t-go:focus-visible{outline:none}
+.type-card:hover .t-go{background:var(--green-d);border-color:var(--green-d);transform:translateY(-1px)}
+.type-card.feature .t-go{background:var(--mustard);border-color:var(--mustard);color:var(--ink)}
+.type-card.feature:hover .t-go{background:#eabb5f;border-color:#eabb5f;color:var(--ink)}
 
 /* configurador + plano */
 .config{display:grid;grid-template-columns:minmax(0,1fr);gap:38px}
@@ -285,25 +296,27 @@ section.block{padding:88px 0;scroll-margin-top:96px}
 .guides{list-style:none;margin:0;padding:0}
 .guides li{border-top:1px solid var(--line)}
 .guides li:last-child{border-bottom:1px solid var(--line)}
-.guides a{
-  display:grid;grid-template-columns:64px 1fr auto 34px;gap:4px 18px;align-items:baseline;
-  padding:28px 6px;text-decoration:none;color:var(--ink);min-height:44px;
+.guides .guide-row{
+  display:grid;grid-template-columns:64px 1fr auto auto;gap:4px 18px;align-items:baseline;
+  padding:28px 6px;color:var(--ink);
+}
+.guides .prep{
+  font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--rust);border:1.5px dashed var(--rust);
+  border-radius:999px;padding:6px 11px;white-space:nowrap;transform:rotate(-1deg);
 }
 .guides .n{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--bronze)}
 .guides .t{
   font-family:"Newsreader",Georgia,serif;font-weight:400;line-height:1.12;
-  font-size:clamp(26px,3.8vw,40px);transition:transform .3s,color .3s;
+  font-size:clamp(26px,3.8vw,40px);
 }
-.guides a:hover .t{transform:translateX(8px);font-style:italic;color:var(--green)}
 .guides .d{grid-column:2;font-size:14.5px;line-height:1.55;color:var(--muted);max-width:58ch}
 .guides .d .err{display:block;margin-top:6px;font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--rust)}
 .guides .m{font-family:"IBM Plex Mono",monospace;font-size:12.5px;white-space:nowrap;color:#7a6a4f}
-.guides .go{font-size:20px;justify-self:end;transition:transform .3s;color:var(--rust)}
-.guides a:hover .go{transform:translate(3px,-3px)}
 @media(max-width:640px){
-  .guides a{grid-template-columns:42px 1fr 26px;padding:22px 2px}
+  .guides .guide-row{grid-template-columns:42px 1fr;padding:22px 2px}
   .guides .m{grid-column:2}
-  .guides .go{grid-column:3;grid-row:1}
+  .guides .prep{grid-column:2;justify-self:start;margin-top:8px}
 }
 
 /* material: fotos de ambiente pequeñas y etiquetadas */
@@ -333,6 +346,12 @@ section.block{padding:88px 0;scroll-margin-top:96px}
   background:var(--bone2);border:1.5px solid var(--line-d);border-radius:6px;
 }
 .input-row .unit{font-family:"IBM Plex Mono",monospace;color:var(--muted);width:34px}
+.input-row input[aria-invalid="true"]{border-color:var(--rust);background:#fff3ec;box-shadow:0 0 0 3px rgba(194,80,42,.16)}
+.field-error{margin-top:8px;font-size:14px;font-weight:600;line-height:1.45;color:var(--rust)}
+.field-error[hidden]{display:none}
+.verdict.invalid{background:var(--rust)}
+.verdict.invalid .vstamp{color:#ffe2b8}
+.verdict.invalid .vsub{color:#fff0e6}
 .verdict{
   background:var(--green);color:var(--bone);border-radius:8px;transform:rotate(.6deg);
   box-shadow:10px 12px 0 rgba(51,84,74,.22);padding:32px;align-self:start;
@@ -734,38 +753,38 @@ footer nav a:hover{color:var(--mustard)}
   <section class="block white-sec" id="guias">
     <div class="wrap">
       <div class="sec-head rv"><span class="no">03 / Guías</span><h2>Empieza por tu hueco, <em>no por el catálogo.</em></h2></div>
-      <p class="sec-sub">Búsquedas concretas, no «los mejores sofás». Cada guía parte de una medida o un uso real: si un modelo no encaja en tu hueco, no aparece como recomendación aunque pague más comisión.</p>
+      <p class="sec-sub">Guías en preparación, sin enlaces hasta que estén publicadas. Búsquedas concretas, no «los mejores sofás»: cada una partirá de una medida o un uso real: si un modelo no encaja en tu hueco, no aparece como recomendación aunque pague más comisión.</p>
       <ol class="guides">
-        <li><a href="#encaje">
-          <span class="n">01</span><span class="t">Sofá cama 140 × 190</span><span class="m">cama 140×190</span><span class="go">↗</span>
+        <li><div class="guide-row">
+          <span class="n">01</span><span class="t">Sofá cama 140 × 190</span><span class="m">cama 140×190</span><span class="prep">En preparación</span>
           <span class="d">La cama de matrimonio estándar para invitados. Comparamos qué ancho total de sofá exige cada modelo para dar esos 140 cm reales, con colchón y grosor a la vista.
           <span class="err">Error típico: «2 plazas» que en realidad duerme a 120 cm.</span></span>
-        </a></li>
-        <li><a href="#encaje">
-          <span class="n">02</span><span class="t">Chaise longue reversible</span><span class="m">chaise reversible</span><span class="go">↗</span>
+        </div></li>
+        <li><div class="guide-row">
+          <span class="n">02</span><span class="t">Chaise longue reversible</span><span class="m">chaise reversible</span><span class="prep">En preparación</span>
           <span class="d">Chaise a izquierda o derecha sin cambiar de sofá. Verificamos si es reversible de verdad o solo «configurable al pedir», y la medida exacta del chaise.
           <span class="err">Error típico: descubrir al mudarte que el lado no se puede cambiar.</span></span>
-        </a></li>
-        <li><a href="#encaje">
-          <span class="n">03</span><span class="t">Modular que entra por ascensor</span><span class="m">puerta y ascensor</span><span class="go">↗</span>
+        </div></li>
+        <li><div class="guide-row">
+          <span class="n">03</span><span class="t">Modular que entra por ascensor</span><span class="m">puerta y ascensor</span><span class="prep">En preparación</span>
           <span class="d">Módulos, brazos desmontables y bultos que pasan por puerta estrecha y ascensor pequeño. Anotamos la medida del bulto mayor.
           <span class="err">Error típico: el sofá cabe en el salón, pero no sube por la escalera.</span></span>
-        </a></li>
-        <li><a href="#encaje">
-          <span class="n">04</span><span class="t">Sofá para salón pequeño</span><span class="m">ancho &lt; 200</span><span class="go">↗</span>
+        </div></li>
+        <li><div class="guide-row">
+          <span class="n">04</span><span class="t">Sofá para salón pequeño</span><span class="m">ancho &lt; 200</span><span class="prep">En preparación</span>
           <span class="d">Menos de 200 cm de ancho y fondo corto, con o sin cama. Priorizamos plazas reales y paso libre para rodearlo.
           <span class="err">Error típico: mirar el ancho y olvidar el fondo y el paso.</span></span>
-        </a></li>
-        <li><a href="#encaje">
-          <span class="n">05</span><span class="t">Antimanchas y desenfundable</span><span class="m">lavable</span><span class="go">↗</span>
+        </div></li>
+        <li><div class="guide-row">
+          <span class="n">05</span><span class="t">Antimanchas y desenfundable</span><span class="m">lavable</span><span class="prep">En preparación</span>
           <span class="d">Para casas con niños o mascotas: fundas que se quitan y se lavan, tejido tratado y qué cubre realmente la garantía de manchas.
           <span class="err">Error típico: «antimanchas» sin funda desmontable ni instrucciones de lavado.</span></span>
-        </a></li>
-        <li><a href="#encaje">
-          <span class="n">06</span><span class="t">Sofá cama para dormir a diario</span><span class="m">uso diario</span><span class="go">↗</span>
+        </div></li>
+        <li><div class="guide-row">
+          <span class="n">06</span><span class="t">Sofá cama para dormir a diario</span><span class="m">uso diario</span><span class="prep">En preparación</span>
           <span class="d">Cuando el sofá cama es la cama principal: mecanismo de apertura diaria, colchón de verdad (14 cm o más) y recambio de fundas y piezas.
           <span class="err">Error típico: un mecanismo de invitados usado 365 noches al año.</span></span>
-        </a></li>
+        </div></li>
       </ol>
 
       <div class="material rv">
@@ -797,18 +816,21 @@ footer nav a:hover{color:var(--mustard)}
         <div class="fields">
           <div class="field">
             <label for="hueco">Ancho del hueco en el salón <span class="hint">— pared a pared o entre muebles</span></label>
-            <div class="input-row"><input id="hueco" type="number" inputmode="numeric" min="80" max="500" value="215"><span class="unit">cm</span></div>
+            <div class="input-row"><input id="hueco" type="number" inputmode="numeric" min="80" max="500" value="215" aria-describedby="err-hueco"><span class="unit">cm</span></div>
+            <p class="field-error" id="err-hueco" hidden></p>
           </div>
           <div class="field">
             <label for="fondo">Largo disponible con la cama abierta o el chaise <span class="hint">— desde la pared hasta donde puede llegar</span></label>
-            <div class="input-row"><input id="fondo" type="number" inputmode="numeric" min="120" max="500" value="245"><span class="unit">cm</span></div>
+            <div class="input-row"><input id="fondo" type="number" inputmode="numeric" min="120" max="500" value="245" aria-describedby="err-fondo"><span class="unit">cm</span></div>
+            <p class="field-error" id="err-fondo" hidden></p>
           </div>
           <div class="field">
             <label for="puerta">Ancho libre de la puerta más estrecha <span class="hint">— o del ascensor, el menor</span></label>
-            <div class="input-row"><input id="puerta" type="number" inputmode="numeric" min="50" max="200" value="75"><span class="unit">cm</span></div>
+            <div class="input-row"><input id="puerta" type="number" inputmode="numeric" min="50" max="200" value="75" aria-describedby="err-puerta"><span class="unit">cm</span></div>
+            <p class="field-error" id="err-puerta" hidden></p>
           </div>
         </div>
-        <div class="verdict" aria-live="polite">
+        <div class="verdict" id="encaje-verdict" aria-live="polite">
           <p class="vstamp">Veredicto del taller</p>
           <p class="big" id="encaje-titulo">Sofá de hasta 210 cm</p>
           <p class="vsub" id="encaje-resumen">Dejando 5 cm de margen para no encajarlo a presión.</p>
@@ -1231,8 +1253,31 @@ footer nav a:hover{color:var(--mustard)}
   var encTitulo = document.getElementById("encaje-titulo");
   var encResumen = document.getElementById("encaje-resumen");
   var encLista = document.getElementById("encaje-lista");
+  var verdictBox = document.getElementById("encaje-verdict");
+  var FIELDS = [
+    {el:hueco, err:document.getElementById("err-hueco"), min:80, max:500, msg:"Introduce el ancho del hueco, entre 80 y 500 cm."},
+    {el:fondo, err:document.getElementById("err-fondo"), min:120, max:500, msg:"Introduce el largo disponible, entre 120 y 500 cm."},
+    {el:puerta, err:document.getElementById("err-puerta"), min:50, max:200, msg:"Introduce el ancho libre de puerta o ascensor, entre 50 y 200 cm."}
+  ];
+  function readField(fd){
+    var raw = fd.el.value.trim();
+    var v = raw === "" ? NaN : parseFloat(raw);
+    var ok = isFinite(v) && v >= fd.min && v <= fd.max;
+    fd.el.setAttribute("aria-invalid", ok ? "false" : "true");
+    fd.err.textContent = ok ? "" : fd.msg;
+    fd.err.hidden = ok;
+    return ok ? v : null;
+  }
   function updateEncaje(){
-    var h = num(hueco, 215), f = num(fondo, 245), p = num(puerta, 75);
+    var h = readField(FIELDS[0]), f = readField(FIELDS[1]), p = readField(FIELDS[2]);
+    if (h === null || f === null || p === null) {
+      verdictBox.classList.add("invalid");
+      encTitulo.textContent = "Revisa las medidas";
+      encResumen.textContent = "Falta una medida válida o hay un valor fuera de rango. Sin las tres medidas no damos veredicto.";
+      encLista.innerHTML = "";
+      return;
+    }
+    verdictBox.classList.remove("invalid");
     var maxAncho = Math.max(80, Math.round(h - 5));
     encTitulo.textContent = "Sofá de hasta " + maxAncho + " cm";
     encResumen.textContent = "Dejando 5 cm de margen sobre tus " + Math.round(h) + " cm de hueco, para no encajarlo a presión ni bloquear enchufes o radiadores.";
